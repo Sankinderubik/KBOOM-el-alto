@@ -1,0 +1,1994 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KBOOM el alto · Fiesta y Año Nuevo</title>
+<meta name="description" content="Elige, agrega y ¡KBOOM! Pide por WhatsApp. Envío GRATIS desde $250 y pago en efectivo.">
+<meta name="theme-color" content="#0B0720">
+
+<!-- AL PUBLICAR: en og:image escribe la dirección completa de la foto, por ejemplo
+     content="https://tu-sitio.com/img/7.jpeg". WhatsApp y Facebook leen estas etiquetas sin
+     ejecutar el JavaScript: si solo llenas URL_SITIO, el link se comparte sin foto. -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="KBOOM el alto · ¡Prende tu fiesta de fin de año!">
+<meta property="og:description" content="Elige, agrega y ¡KBOOM! Pide por WhatsApp. Envío GRATIS desde $250 y pago en efectivo.">
+<meta property="og:image" content="img/7.jpeg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='256' height='256' viewBox='0 0 64 64'%3E%3Cpolygon points='33.6,4.5 39.4,9.9 47.8,8.1 48.1,17.7 59.2,18.4 53.9,27.5 60.8,33.7 53.7,39.2 57.5,48.8 46.8,48.7 45.5,59 36.5,54.1 30.2,62.7 25.2,52.5 16,56.2 15,47.1 4.9,45.5 11.3,36.2 1.8,30.2 11,25 6,14.8 16.7,14.8 19.5,7 27.5,10.2' fill='%23FFC23D' stroke='%23140A26' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M20 19h9v10l8-10h11L37 32l12 14H38l-9-11v11h-9z' fill='%23FF2E88' stroke='%23140A26' stroke-width='3' stroke-linejoin='round' paint-order='stroke'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- media="print" + onload: las letras no frenan la primera pintada con mala señal -->
+<link id="fuentes" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Bungee&family=Rubik:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+
+<style>
+/* ═══════════════ BASE ═══════════════ */
+:root{
+  --noche:#0B0720; --noche-2:#1A0B3D; --rosa:#FF2E88; --dorado:#FFC23D; --cian:#2EE6FF;
+  --crema:#FFF6E5; --tinta:#140A26; --error:#FF4D5E;
+  --f-titulo:"Bungee","Arial Black",Impact,sans-serif;
+  --f-comic:"Bangers",Impact,"Arial Black",sans-serif;
+  --f-texto:"Rubik",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --neon-rosa:0 0 .03em #fff,0 0 .09em var(--rosa),0 0 .22em var(--rosa),0 0 .46em var(--rosa),0 0 .95em rgb(255 46 136/.75);
+  --neon-cian:0 0 .03em #fff,0 0 .1em var(--cian),0 0 .3em rgb(46 230 255/.8),0 0 .7em rgb(46 230 255/.5);
+  --resorte:cubic-bezier(.22,1.3,.36,1);
+  --margen:max(14px,env(safe-area-inset-left),env(safe-area-inset-right));
+  --alto-cab:calc(64px + env(safe-area-inset-top));
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--noche);color:var(--crema);font:400 16px/1.45 var(--f-texto);-webkit-text-size-adjust:100%;text-size-adjust:100%;scrollbar-gutter:stable;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+html.con-capa,html.con-capa body{overflow:hidden}
+body{min-height:100vh;min-height:100dvh}
+[hidden]{display:none!important}
+button,input,textarea{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer;-webkit-user-select:none;user-select:none}
+button,.btn,label{touch-action:manipulation}
+button,.btn{transition:scale .12s}
+button:active,.btn:active{scale:.96}
+:focus-visible{outline:3px solid var(--cian);outline-offset:3px}
+h1,h2,h3{font-weight:400}
+ol,ul{list-style:none}
+a{color:inherit}
+.ico{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.solo-lector{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+#cielo,#fx{position:fixed;top:0;left:0;width:100%;height:100vh;height:100lvh;pointer-events:none}
+#cielo{z-index:-1;background:radial-gradient(110% 45% at 50% 104%,#56146b 0,transparent 72%),linear-gradient(var(--noche),var(--noche-2))}
+#fx{z-index:100}
+
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:54px;padding:8px 18px;border-radius:16px;font:400 16px/1.15 var(--f-titulo);text-align:center;text-decoration:none;background:var(--dorado);color:var(--tinta);box-shadow:0 4px 0 #a86b00,0 0 26px rgb(255 194 61/.28)}
+.btn.linea{background:none;color:var(--crema);border:2px solid rgb(255 246 229/.35);box-shadow:none}
+
+/* ═══════════════ LOGO Y CABECERA ═══════════════ */
+.logo{position:relative;display:inline-block;isolation:isolate;font:400 30px/1 var(--f-titulo);padding-left:.22em;white-space:nowrap}
+.logo b{display:block;font-weight:400;color:#FFE9F3;text-shadow:var(--neon-rosa);animation:letrero 8s infinite}
+.logo small{display:block;font-size:.4em;letter-spacing:.3em;margin:.18em 0 0 .72em;color:var(--cian);text-shadow:0 0 .6em rgb(46 230 255/.8)}
+.logo svg{position:absolute;z-index:-1;left:-.2em;top:-.42em;width:1.72em;height:1.72em;fill:var(--dorado);stroke:var(--tinta);stroke-width:2.6;stroke-linejoin:round;rotate:-8deg}
+.logo i{font-style:normal;color:#fff;text-shadow:.05em .05em 0 var(--tinta),-.04em -.04em 0 var(--tinta),.05em -.04em 0 var(--tinta),-.04em .05em 0 var(--tinta),0 0 .3em var(--rosa)}
+@keyframes letrero{0%,90%,92.4%,95%,100%{opacity:1}91%,93.6%{opacity:.35}92%{opacity:.8}}
+
+.cabecera{position:fixed;inset:0 0 auto;z-index:20;background:rgb(11 7 32/.74);-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);border-bottom:1px solid rgb(255 46 136/.32)}
+.cabecera-in{display:flex;align-items:center;gap:4px;height:var(--alto-cab);max-width:1100px;margin:auto;padding:env(safe-area-inset-top) var(--margen) 0}
+.cabecera .logo{margin-right:auto;min-width:0}
+.icono{position:relative;display:grid;place-items:center;width:48px;height:48px;border-radius:14px;color:var(--cian)}
+.icono .ico{filter:drop-shadow(0 0 6px rgb(46 230 255/.7))}
+#btn-sonido[aria-pressed=true]{color:rgb(255 246 229/.62)}
+#btn-sonido[aria-pressed=true] .ico{filter:none}
+#globo{position:absolute;top:1px;right:0;min-width:22px;height:22px;padding:0 5px;border-radius:11px;background:var(--rosa);color:var(--tinta);font:700 13px/22px var(--f-texto);text-align:center;box-shadow:0 0 10px var(--rosa)}
+
+/* ═══════════════ INTRO ═══════════════ */
+.intro{position:fixed;inset:0;z-index:60;display:grid;place-items:center;animation:fuera 0s 2.2s forwards}
+.intro>i{position:absolute;inset:0;background:linear-gradient(var(--noche),var(--noche-2))}
+.intro .logo{font-size:min(17.5vw,130px);opacity:0}
+@keyframes fuera{to{visibility:hidden}}
+
+/* ═══════════════ PORTADA ═══════════════ */
+.hero{max-width:1100px;margin:auto;padding:calc(var(--alto-cab) + 18px) var(--margen) 0;text-align:center}
+.titular{overflow-wrap:anywhere;font:400 clamp(16px,6.8vw,38px)/1.04 var(--f-titulo)}
+.titular em{display:block;font-style:normal;font-size:2.95em;line-height:.96;color:#FFE9F3;text-shadow:var(--neon-rosa);text-transform:uppercase;animation:letrero 8s 4s infinite}
+.gancho{margin-top:10px;font-weight:600;font-size:clamp(14px,3.95vw,18px);text-wrap:balance}
+.gancho b{color:var(--dorado);font-weight:700}
+.cuenta{max-width:440px;margin:18px auto 0;padding:10px 12px 12px;border:1px solid rgb(46 230 255/.4);border-radius:18px;background:rgb(46 230 255/.06)}
+.cuenta h3{font:600 14px/1.3 var(--f-texto);margin-bottom:6px}
+.cuenta .digitos{display:grid;grid-template-columns:repeat(4,1fr)}
+.cuenta .digitos div+div{border-left:1px solid rgb(46 230 255/.2)}
+.cuenta b{display:flex;justify-content:center;font:400 clamp(27px,8.6vw,40px)/1.1 var(--f-titulo);color:#E9FDFF;text-shadow:var(--neon-cian)}
+.cuenta b i{font-style:normal;width:.74em;text-align:center}
+.cuenta span{font-size:12.5px;font-weight:500;color:rgb(255 246 229/.82)}
+.cuenta .feliz{font:400 clamp(28px,9.5vw,46px)/1.1 var(--f-titulo);color:#E9FDFF;text-shadow:var(--neon-cian)}
+.pasos{display:grid;grid-template-columns:repeat(3,1fr);max-width:440px;margin:18px auto 0}
+.pasos li{position:relative;display:flex;flex-direction:column;align-items:center;font-size:12.5px;line-height:1.25}
+.pasos li+li::before{content:"";position:absolute;top:23px;right:calc(50% + 28px);left:calc(-50% + 28px);height:4px;border-radius:2px;background:repeating-linear-gradient(115deg,#B9822B 0 4px,#7A4E12 4px 7px)}
+.pasos .ico{box-sizing:content-box;padding:11px;border-radius:50%;background:rgb(46 230 255/.1);border:2px solid var(--cian);color:var(--cian)}
+.pasos li:last-child .ico{background:var(--dorado);border-color:var(--dorado);color:var(--tinta);box-shadow:0 0 22px rgb(255 194 61/.65)}
+.pasos b{margin-top:7px;font:400 14px/1.15 var(--f-titulo)}
+
+/* ═══════════════ REJILLA ═══════════════ */
+.subtitulo{max-width:1100px;margin:30px auto 0;padding:0 var(--margen);font:400 clamp(20px,5.8vw,30px)/1.1 var(--f-titulo);scroll-margin-top:calc(var(--alto-cab) + 14px)}
+.rejilla{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px;max-width:1100px;margin:auto;padding:18px var(--margen) 0}
+.tarjeta{position:relative;display:flex;flex-direction:column;padding:8px;border-radius:18px;background:rgb(255 255 255/.06);border:1px solid rgb(255 46 136/.35);transition:border-color .25s,box-shadow .25s}
+.tarjeta:active{border-color:var(--rosa);box-shadow:0 0 0 1px var(--rosa),0 0 26px rgb(255 46 136/.55);transition-duration:0s}
+.tarjeta h3{margin:10px 2px;font:400 14.5px/1.16 var(--f-titulo);overflow-wrap:anywhere}
+.tarjeta h3 small,.linea-carrito small{display:block;margin-top:3px;font:500 13.5px/1.2 var(--f-texto);color:var(--cian)}
+.accion{margin-top:auto;scroll-margin-bottom:calc(86px + env(safe-area-inset-bottom))}
+.foto{position:relative;display:block;width:100%;aspect-ratio:3/4;border-radius:12px;overflow:hidden;background:linear-gradient(105deg,rgb(255 255 255/.05) 35%,rgb(255 255 255/.2) 50%,rgb(255 255 255/.05) 65%) 0 0/250% 100%;animation:esqueleto 1.3s linear infinite}
+.foto.lista{animation:none;background:none}
+.foto img{display:block;width:100%;height:100%;aspect-ratio:3/4;object-fit:cover;opacity:0;transition:opacity .5s}
+.foto.lista img{opacity:1}
+.foto.rota img{visibility:hidden}
+.foto.rota::after{content:"🎆";position:absolute;inset:0;display:grid;place-items:center;font-size:48px}
+@keyframes esqueleto{from{background-position:120% 0}to{background-position:-60% 0}}
+
+.precio{position:absolute;z-index:1;top:-9px;right:-7px;width:68px;height:68px;display:grid;place-items:center;rotate:-8deg;font:400 calc(32px - (var(--l) - 2)*2.9px)/1 var(--f-comic);letter-spacing:.02em;color:var(--tinta);pointer-events:none;filter:drop-shadow(0 4px 5px rgb(0 0 0/.45))}
+.precio svg{position:absolute;inset:0;z-index:-1;fill:var(--dorado);stroke:var(--tinta);stroke-width:4;stroke-linejoin:round}
+.etiqueta{position:absolute;left:8px;top:8px;padding:4px 9px;border-radius:8px;background:var(--cian);color:var(--tinta);font:700 12.5px/1.2 var(--f-texto)}
+.sello{position:absolute;inset:0;display:grid;place-items:center;background:rgb(11 7 32/.5)}
+.sello b{padding:4px 12px;border:4px solid var(--error);border-radius:8px;background:var(--crema);color:#B3122A;font:400 28px/1 var(--f-comic);letter-spacing:.06em;rotate:-14deg}
+
+.btn-agregar{width:100%;height:48px;border:2px solid var(--rosa);border-radius:14px;background:rgb(255 46 136/.14);font:400 15px/1 var(--f-titulo);box-shadow:0 0 14px rgb(255 46 136/.3),inset 0 0 12px rgb(255 46 136/.22)}
+.btn-agregar:active{background:var(--rosa)}
+.btn-agregar:disabled{border-color:rgb(255 246 229/.25);background:none;box-shadow:none;color:rgb(255 246 229/.7);cursor:default}
+.contador{display:grid;grid-template-columns:44px minmax(30px,1fr) 44px;align-items:stretch;height:48px;border:2px solid var(--rosa);border-radius:14px;background:rgb(255 46 136/.2)}
+.contador button{display:grid;place-items:center;font:400 24px/1 var(--f-titulo)}
+.contador button:disabled{opacity:.35}
+.contador output{display:grid;place-items:center;font:400 24px/1 var(--f-comic);letter-spacing:.03em}
+
+footer{max-width:1100px;margin:40px auto 0;padding:0 var(--margen) calc(112px + env(safe-area-inset-bottom));text-align:center;font-size:14.5px}
+footer .btn{width:auto;display:inline-flex;margin-bottom:16px}
+
+/* ═══════════════ BARRA INFERIOR ═══════════════ */
+.barra{position:fixed;z-index:20;left:var(--margen);right:var(--margen);bottom:calc(12px + env(safe-area-inset-bottom));max-width:520px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:58px;padding:0 clamp(12px,3.9vw,18px);border-radius:18px;background:var(--dorado);color:var(--tinta);font-weight:700;font-size:clamp(14px,4.05vw,16px);box-shadow:0 8px 34px rgb(0 0 0/.5),0 0 30px rgb(255 194 61/.38);transform:translateY(180%);visibility:hidden;transition:scale .12s,transform .45s var(--resorte),visibility 0s .45s}
+.barra.visible{transform:none;visibility:visible;transition-delay:0s}
+.barra span:last-child{font:400 clamp(12px,3.6vw,15px)/1 var(--f-titulo);white-space:nowrap}
+
+/* ═══════════════ HOJAS (BOTTOM SHEETS) ═══════════════ */
+.velo{position:fixed;inset:0;z-index:25;background:rgb(11 7 32/.66);-webkit-backdrop-filter:blur(7px);backdrop-filter:blur(7px);opacity:0;visibility:hidden;transition:opacity .35s,visibility 0s .35s}
+.velo.visible{opacity:1;visibility:visible;transition-delay:0s}
+.hoja{position:fixed;inset:auto 0 0;z-index:30;display:flex;flex-direction:column;padding:0 env(safe-area-inset-right) 0 env(safe-area-inset-left);max-height:92vh;max-height:92dvh;border-radius:26px 26px 0 0;background:linear-gradient(#2A1256,#170A36 45%);border-top:2px solid var(--rosa);box-shadow:0 -8px 50px rgb(255 46 136/.35);transform:translateY(106%);visibility:hidden;outline:0;transition:transform .5s var(--resorte),visibility 0s .5s}
+.hoja.abierta{transform:none;visibility:visible;transition-delay:0s}
+.hoja.tirando{transition:none}
+.hoja::after{content:"";position:absolute;inset:100% 0 auto;height:140px;background:#170A36}
+.manija{flex:none;display:grid;place-items:center;height:26px;touch-action:none;cursor:grab}
+.manija::before{content:"";width:46px;height:5px;border-radius:3px;background:rgb(255 246 229/.42)}
+.cuerpo{overflow-y:auto;overscroll-behavior:contain;padding:0 18px}
+.cerrar{position:absolute;z-index:2;top:12px;right:calc(10px + env(safe-area-inset-right));display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:rgb(11 7 32/.6)}
+
+#ficha .cuerpo{position:relative;padding-bottom:calc(20px + env(safe-area-inset-bottom))}
+#ficha .marco{position:relative}
+#ficha .foto{max-height:50vh;max-height:50dvh;border-radius:18px}
+#ficha .precio{top:auto;right:-6px;bottom:-26px;width:96px;height:96px;font-size:calc(46px - (var(--l) - 2)*4.4px)}
+#ficha h2{margin:16px 92px 4px 0;font:400 23px/1.12 var(--f-titulo);overflow-wrap:anywhere}
+#ficha p{min-height:1.45em}
+.fila{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:14px 0}
+.fila .contador{width:156px}
+.fila>span{font-weight:600}
+
+/* ═══════════════ CARRITO ═══════════════ */
+#carrito{height:92vh;height:92dvh}
+.cab-hoja{flex:none;display:flex;align-items:center;min-height:44px;padding:0 64px 0 18px}
+.cab-hoja h2{font:400 21px/1.1 var(--f-titulo)}
+.cab-hoja .atras{min-height:44px;margin-left:-8px;padding:0 14px 0 8px;font-weight:600;color:var(--cian)}
+.indicador{flex:none;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px 18px 12px;font-weight:600;font-size:14px;color:rgb(255 246 229/.7)}
+.indicador li{padding-top:7px;border-top:4px solid rgb(255 246 229/.2);transition:border-color .3s}
+.indicador li.hecho{border-color:var(--rosa)}
+.indicador li[aria-current]{color:var(--crema)}
+.pasos-hoja{flex:1;min-height:0;display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr);overflow:hidden;overflow:clip}
+.paso{grid-area:1/1;display:flex;flex-direction:column;min-height:0;transition:transform .38s cubic-bezier(.2,.8,.3,1),opacity .28s,visibility 0s}
+.paso .cuerpo{flex:1}
+#carrito[data-paso="1"] #paso-2,#carrito[data-paso="2"] #paso-1{opacity:0;visibility:hidden;transition-delay:0s,0s,.38s}
+#carrito[data-paso="1"] #paso-2{transform:translateX(45%)}
+#carrito[data-paso="2"] #paso-1{transform:translateX(-45%)}
+.linea-carrito{display:grid;grid-template-columns:66px minmax(0,1fr) 44px;column-gap:12px;align-items:start;padding:12px 0;border-bottom:1px solid rgb(255 246 229/.14)}
+.linea-carrito .foto{grid-row:span 2;border-radius:10px}
+.linea-carrito h3{font:400 15px/1.2 var(--f-titulo);overflow-wrap:anywhere}
+.linea-carrito .quitar{display:grid;place-items:center;width:44px;height:44px;margin:-8px -8px 0 0;color:rgb(255 246 229/.75)}
+.linea-carrito .abajo{grid-column:2/4;display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:8px}
+.linea-carrito .contador{width:136px}
+.linea-carrito .abajo b{font:400 25px/1 var(--f-comic);letter-spacing:.03em;color:var(--dorado)}
+.pie{flex:none;padding:12px 18px calc(16px + env(safe-area-inset-bottom));border-top:1px solid rgb(255 46 136/.35);background:rgb(11 7 32/.4)}
+.suma{display:flex;justify-content:space-between;align-items:baseline;margin:6px 0 12px;font-weight:600}
+.suma b{font:400 29px/1 var(--f-comic);letter-spacing:.03em;color:var(--dorado)}
+.vacio{flex:1;display:grid;align-content:center;justify-items:center;gap:20px;padding:24px 34px 60px;text-align:center;font-weight:600;font-size:19px;text-wrap:balance}
+.vacio .btn{width:auto}
+
+.mecha svg{display:block;width:100%;max-width:420px;margin:auto;overflow:visible}
+.mecha path{fill:none;stroke-width:6.5}
+.mecha .cuerda{stroke:#C98F35}
+.mecha .trenza{stroke:#7A4E12;stroke-dasharray:2.6 4.4}
+.mecha .quemada{stroke:#43335F}
+.mecha .flama circle{fill:url(#brasa)}
+.mecha .flama path{fill:#fff;stroke:none}
+.mecha .flama>g{animation:flama .34s infinite alternate}
+.mecha .premio{opacity:0;fill:var(--dorado);stroke:var(--tinta);stroke-width:2.4;stroke-linejoin:round}
+.mecha .premio text{font:400 19px var(--f-comic);fill:var(--tinta);stroke:none;text-anchor:middle}
+.mecha.libre .premio{opacity:1}
+.mecha.libre .nave,.mecha.libre .flama{opacity:0}
+.mecha p{text-align:center;font-weight:600}
+.mecha p b{color:var(--dorado)}
+@keyframes flama{from{transform:scale(.8) rotate(0)}to{transform:scale(1.25) rotate(40deg)}}
+.nave-suelta{position:fixed;left:0;top:0;z-index:95;pointer-events:none}
+
+/* ═══════════════ FORMULARIO ═══════════════ */
+#datos{padding-bottom:calc(26px + env(safe-area-inset-bottom))}
+.campo{display:block;border:0;margin-bottom:18px;min-width:0}
+.campo>label,.campo>legend{display:block;margin-bottom:7px;font-weight:600}
+.campo i{font-style:normal;color:var(--rosa)}
+.campo small{font-size:14px;font-weight:400;color:rgb(255 246 229/.78)}
+.campo input:not([type=radio]),.campo textarea{display:block;width:100%;min-height:50px;padding:12px 14px;border:1.5px solid rgb(255 246 229/.34);border-radius:14px;background:rgb(255 255 255/.07);font-size:16px;line-height:1.4;-webkit-appearance:none;appearance:none}
+.campo textarea{min-height:78px;resize:vertical}
+.campo input::placeholder,.campo textarea::placeholder{color:rgb(255 246 229/.6)}
+.campo input:not([type=radio]):focus,.campo textarea:focus{outline:0;border-color:var(--cian);box-shadow:0 0 0 1px var(--cian),0 0 18px rgb(46 230 255/.35)}
+.campo input:-webkit-autofill{-webkit-text-fill-color:var(--crema);box-shadow:0 0 0 99px #2A1550 inset}
+.campo.mal input:not([type=radio]){border-color:var(--error);box-shadow:0 0 0 1px var(--error),0 0 20px rgb(255 77 94/.7)}
+.error{display:none;margin-top:7px;font-weight:600;font-size:15px;color:#FF9AA4}
+.campo.mal .error{display:block}
+.opciones{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.opciones label{position:relative;display:block}
+.opciones input{position:absolute;opacity:0;inset:0}
+.opciones span,.atajos button{display:grid;place-items:center;min-height:50px;padding:6px 4px;border:1.5px solid rgb(255 246 229/.34);border-radius:14px;text-align:center;font-weight:600;font-size:15px;line-height:1.2;cursor:pointer;transition:background .2s,border-color .2s}
+.opciones input:checked+span,.atajos button[aria-pressed=true]{border-color:var(--rosa);background:rgb(255 46 136/.3);box-shadow:0 0 16px rgb(255 46 136/.4)}
+.opciones input:focus-visible+span{outline:3px solid var(--cian);outline-offset:2px}
+.atajos{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.atajos button{flex:1 1 66px;min-height:46px}
+.nota{padding:12px 14px;border-radius:14px;background:rgb(255 194 61/.12);border:1px solid rgb(255 194 61/.4);font-weight:600;margin-bottom:18px}
+.nota+.campo{margin-top:-6px}
+.btn-ubicacion{display:flex;align-items:center;justify-content:center;width:100%;min-height:50px;border:1.5px dashed var(--cian);border-radius:14px;font-weight:600;color:var(--cian)}
+.btn-ubicacion:disabled{opacity:.7}
+.estado-ubi{margin-top:8px;font-size:15px}
+.estado-ubi button{min-height:44px;padding:0 8px;text-decoration:underline;font-weight:600}
+.mini{margin-bottom:18px;padding:10px 14px 4px;border-radius:14px;background:rgb(11 7 32/.45)}
+.mini svg{max-width:230px}
+.mini .mas{display:block;width:100%;min-height:44px;font-weight:700;color:var(--cian)}
+.resumen{margin-bottom:18px;border-top:1px solid rgb(255 246 229/.2);padding-top:12px}
+.resumen div{display:flex;justify-content:space-between;align-items:baseline;padding:3px 0}
+.resumen .total{padding-top:8px;font:400 20px/1 var(--f-titulo)}
+.resumen .total dd{font:400 46px/1 var(--f-comic);letter-spacing:.02em;color:var(--dorado)}
+
+/* El botón que explota: nada aquí depende del contenedor, para que los pedazos clonados se vean idénticos */
+.btn-kboom{position:relative;display:block;width:100%;min-height:84px;border-radius:26px;background:linear-gradient(100deg,#FFC23D,#FF7A63 58%,#FF2E88);color:#140A26;font:400 15.5px/1.1 var(--f-titulo);text-align:center;letter-spacing:0;box-shadow:0 5px 0 #8d1250,0 0 34px rgb(255 46 136/.5)}
+.btn-kboom b{display:block;font-weight:400;font-size:33px;line-height:1.05}
+.btn-kboom svg{position:absolute;inset:1.5px;width:calc(100% - 3px);height:calc(100% - 3px);overflow:visible;pointer-events:none}
+.btn-kboom rect{fill:none;stroke:#fff;stroke-width:3.5;stroke-linecap:round;stroke-dasharray:4 96;animation:mecha 2.6s linear infinite;filter:drop-shadow(0 0 5px #FFC23D) drop-shadow(0 0 10px #fff)}
+.btn-kboom.prendido{background:linear-gradient(100deg,#FFE39A,#FFA48F 58%,#FF6FAC);box-shadow:0 5px 0 #8d1250,0 0 60px #FFC23D,0 0 110px rgb(255 46 136/.8)}
+.btn-kboom.prendido svg{opacity:0}
+@keyframes mecha{to{stroke-dashoffset:-100}}
+.fragmento{position:fixed;margin:0;pointer-events:none;will-change:transform}
+
+/* ═══════════════ FINAL, VISOR Y PREGUNTA ═══════════════ */
+#fragmentos{position:fixed;inset:0;z-index:70;pointer-events:none;overflow:hidden}
+.destello{position:fixed;inset:0;z-index:80;background:#fff;pointer-events:none}
+.final{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:calc(70px + env(safe-area-inset-top)) calc(var(--margen) + 8px) calc(22px + env(safe-area-inset-bottom));text-align:center;overflow:hidden;visibility:hidden;outline:0}
+.final.abierta{visibility:visible}
+.final::before{content:"";position:absolute;inset:0;background:radial-gradient(90% 55% at 50% 40%,#48167A,var(--noche));opacity:0;transition:opacity .45s}
+.final.noche::before{opacity:1}
+.velocidad{position:absolute;inset:0;width:100%;height:100%;fill:var(--crema);opacity:0}
+.letrero{position:relative;width:min(100%,520px);flex:none;opacity:0}
+.letrero svg{display:block;width:100%;overflow:visible}
+.final.noche .letrero{opacity:1}
+.final.noche .velocidad{opacity:.13}
+.mensaje-final,.acciones-final{position:relative;width:min(100%,380px);opacity:0;visibility:hidden;transition:opacity .35s,visibility 0s}
+.final.abriendo .mensaje-final,.final.listo .acciones-final{opacity:1;visibility:visible}
+.mensaje-final h2{font:400 clamp(20px,6.2vw,27px)/1.15 var(--f-titulo);color:#FFE9F3;text-shadow:var(--neon-rosa)}
+.mensaje-final p{min-height:2.9em;margin-top:4px;font-weight:600;text-wrap:balance}
+.barra-chispas{height:8px;margin-top:-10px;border-radius:4px;background:rgb(255 246 229/.18);overflow:hidden}
+.barra-chispas i{display:block;width:0;height:100%;border-radius:4px;background:linear-gradient(90deg,var(--rosa),var(--dorado),#fff)}
+.final.listo .barra-chispas{visibility:hidden}
+.acciones-final{display:grid;gap:10px}
+
+.pegatina{position:fixed;z-index:90;translate:-50% -50%;pointer-events:none}
+.pegatina svg{display:block;width:100%;overflow:visible}
+.vineta text{font-family:var(--f-comic);stroke:#140A26;stroke-linejoin:round;paint-order:stroke;text-anchor:middle}
+
+.visor{position:fixed;inset:0;z-index:40;display:grid;place-items:center;background:#05030f;touch-action:none;opacity:0;visibility:hidden;outline:0;transition:opacity .25s,visibility 0s .25s}
+.visor.abierta{opacity:1;visibility:visible;transition-delay:0s}
+.visor img{max-width:100%;max-height:100vh;max-height:100dvh;width:auto;height:auto;-webkit-user-select:none;user-select:none;-webkit-user-drag:none}
+.visor .cerrar{top:calc(12px + env(safe-area-inset-top))}
+.visor p{position:absolute;bottom:calc(18px + env(safe-area-inset-bottom));left:20px;right:20px;text-align:center;font-size:14.5px;text-shadow:0 1px 5px #000;pointer-events:none}
+
+.pregunta{position:fixed;inset:0;z-index:65;display:grid;place-items:center;padding:22px;background:rgb(11 7 32/.78);visibility:hidden;opacity:0;outline:0;transition:opacity .25s,visibility 0s .25s}
+.pregunta.abierta{visibility:visible;opacity:1;transition-delay:0s}
+.pregunta>div{width:min(100%,380px);display:grid;gap:12px;padding:24px 20px 20px;border-radius:22px;border:2px solid var(--dorado);background:#22104A;box-shadow:0 0 50px rgb(255 194 61/.35);text-align:center}
+.pregunta h2{margin-bottom:6px;font:400 21px/1.2 var(--f-titulo);text-wrap:balance}
+
+.aviso{position:fixed;z-index:92;left:50%;bottom:calc(88px + env(safe-area-inset-bottom));translate:-50% 0;width:max-content;max-width:calc(100% - 32px);padding:11px 16px;border:3px solid var(--tinta);border-radius:6px;background:var(--crema);color:var(--tinta);font-weight:600;text-align:center;text-wrap:balance;rotate:-1deg;box-shadow:5px 5px 0 var(--rosa);pointer-events:none;opacity:0;visibility:hidden;transition:opacity .2s,visibility 0s .2s}
+.aviso.visible{opacity:1;visibility:visible;transition-delay:0s}
+
+/* ═══════════════ PANTALLAS GRANDES ═══════════════ */
+@media (min-width:700px){
+  .rejilla{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 20px}
+  .tarjeta{padding:12px}
+  .tarjeta h3{font-size:19px}
+  .precio{width:88px;height:88px;top:-12px;right:-7px;font-size:calc(42px - (var(--l) - 2)*3.9px)}
+}
+@media (min-width:900px){
+  .hero{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:40px;text-align:left;padding-top:calc(var(--alto-cab) + 44px)}
+  .titular{font-size:min(40px,(100vw - 2*var(--margen) - 55px)*.0445)}      /* que FIESTA quepa en su columna */
+  .cuenta,.pasos{text-align:center}
+  .hoja{inset:0 0 0 auto;width:calc(420px + env(safe-area-inset-right));padding-left:0;max-height:none;border-radius:26px 0 0 26px;border-top:0;border-left:2px solid var(--rosa);transform:translateX(106%)}
+  .hoja,#carrito{height:100vh;height:100dvh}
+  .hoja::after{inset:0 auto 0 100%;width:140px;height:auto}
+  .manija{height:14px;cursor:default}
+  .manija::before{display:none}
+}
+@media (max-width:319px){                        /* teléfono con la página ampliada al 150 % */
+  .rejilla{grid-template-columns:1fr}
+  .linea-carrito .abajo{flex-wrap:wrap}
+}
+@media (max-height:520px){                       /* celular acostado: la lista y el pie se desplazan juntos */
+  #paso-1{overflow-y:auto;overscroll-behavior:contain}
+  #lineas{flex:none;overflow:visible}
+}
+@media (max-height:320px){                       /* teclado abierto en pantalla baja: todo el hueco es para el campo */
+  #carrito:has(input:not([type=radio]):focus,textarea:focus) :is(.manija,.cab-hoja,.indicador,.cerrar){display:none}
+}
+@media (max-height:520px) and (orientation:landscape){
+  .final{display:grid;grid-template-columns:1fr 1fr;place-content:center;place-items:center;gap:10px 24px;padding-top:12px;padding-bottom:max(12px,env(safe-area-inset-bottom))}
+  .letrero{grid-row:span 2}
+  .mensaje-final h2{font-size:20px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition-property:opacity,visibility!important;scroll-behavior:auto!important}
+  .hoja{opacity:0}
+  .hoja.abierta{opacity:1}
+}
+
+/* ═══════════════ PÓSTER (?poster) ═══════════════ */
+.modo-poster body{display:grid;justify-items:center;gap:18px;padding:22px 14px 40px}
+.poster{container-type:inline-size;position:relative;width:min(100%,816px);aspect-ratio:8.5/11;background:#fff;color:var(--tinta);overflow:hidden;border-radius:8px}
+.poster>svg.esquina{position:absolute;width:100%;height:100%}
+.poster-in{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:3.4cqw 6cqw 3.2cqw;text-align:center}
+.poster .logo-poster{width:70cqw;overflow:visible}
+.logo-poster text{font-family:var(--f-titulo);paint-order:stroke;stroke:#140A26;stroke-linejoin:round}
+.poster h2{font:400 5.2cqw/1.1 var(--f-comic);letter-spacing:.02em}
+.poster h2 em{font-style:normal;color:#D4106A}
+.marco-qr{width:57cqw;aspect-ratio:1;display:grid;place-items:center;border:.7cqw solid var(--tinta);border-radius:3cqw;background:#fff;box-shadow:1.4cqw 1.4cqw 0 var(--dorado);overflow:hidden;font-size:2.4cqw}
+.marco-qr canvas{display:block;width:100%;height:100%}
+.pasos-poster{display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;width:100%}
+.pasos-poster li{display:flex;flex-direction:column;align-items:center;font-size:2.3cqw;line-height:1.3}
+.pasos-poster .ico{box-sizing:content-box;width:5.6cqw;height:5.6cqw;padding:2cqw;border:.5cqw solid var(--tinta);border-radius:50%}
+.pasos-poster b{margin-top:1cqw;font:400 3.5cqw/1.15 var(--f-titulo)}
+.poster small{font-size:2cqw;overflow-wrap:anywhere}
+.no-imprimir{max-width:520px;text-align:center}
+@page{size:letter portrait;margin:0}
+@media print{
+  .no-imprimir{display:none!important}
+  html,body{background:#fff!important}
+  .modo-poster body{display:block;padding:0;min-height:0}
+  .poster{width:8.5in;height:10.98in;aspect-ratio:auto;border-radius:0}
+}
+</style>
+</head>
+<body>
+<div id="intro" class="intro"><i></i></div>
+<canvas id="cielo" aria-hidden="true"></canvas>
+
+<svg id="defs" width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="trama" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><circle cx="4.5" cy="4.5" r="2.3" fill="#FF2E88" fill-opacity=".42"/></pattern>
+    <radialGradient id="brasa"><stop offset="0" stop-color="#fff"/><stop offset=".32" stop-color="#FFC23D"/><stop offset="1" stop-color="#FF2E88" stop-opacity="0"/></radialGradient>
+  </defs>
+  <symbol id="estrella" viewBox="0 0 64 64"><polygon points="33.6,4.5 39.4,9.9 47.8,8.1 48.1,17.7 59.2,18.4 53.9,27.5 60.8,33.7 53.7,39.2 57.5,48.8 46.8,48.7 45.5,59 36.5,54.1 30.2,62.7 25.2,52.5 16,56.2 15,47.1 4.9,45.5 11.3,36.2 1.8,30.2 11,25 6,14.8 16.7,14.8 19.5,7 27.5,10.2"/></symbol>
+  <symbol id="nave" viewBox="-15 -3 30 50"><g stroke="#140A26" stroke-width="1.8" stroke-linejoin="round"><path d="M-6 28l-8 13 8-3zM6 28l8 13-8-3z" fill="#2EE6FF"/><path d="M0 0c8 8 10 22 7 39H-7C-10 22-8 8 0 0z" fill="#FFF6E5"/><path d="M0 0c4.4 4.4 7 9.4 8 15H-8C-7 9.4-4.4 4.4 0 0z" fill="#FF2E88"/><circle cy="24" r="3.6" fill="#2EE6FF"/></g></symbol>
+  <symbol id="i-carrito" viewBox="0 0 24 24"><path d="M2.5 4h2.6l2.4 11.1a1.7 1.7 0 0 0 1.7 1.4h7.9a1.7 1.7 0 0 0 1.6-1.3L20.8 8H6.1"/><circle cx="9.7" cy="20.2" r="1.3"/><circle cx="16.8" cy="20.2" r="1.3"/></symbol>
+  <symbol id="i-sonido" viewBox="0 0 24 24"><path d="M3.5 9.5v5H7l5 4v-13l-5 4zM15.5 9a4.3 4.3 0 0 1 0 6M18.2 6.3a8.2 8.2 0 0 1 0 11.4"/></symbol>
+  <symbol id="i-mudo" viewBox="0 0 24 24"><path d="M3.5 9.5v5H7l5 4v-13l-5 4zM16 9.5l5 5M21 9.5l-5 5"/></symbol>
+  <symbol id="i-cerrar" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-basura" viewBox="0 0 24 24"><path d="M4.5 7h15M9.5 7V4.5h5V7M6.5 7l.9 12.5h9.2L17.5 7M10.2 10.8v5.2M13.8 10.8v5.2"/></symbol>
+  <symbol id="i-elige" viewBox="0 0 24 24"><path d="M8.6 12.6V4.7a1.7 1.7 0 0 1 3.4 0v5.6l5.6 1a2.6 2.6 0 0 1 2.1 3l-.6 3.4A4.6 4.6 0 0 1 14.6 21.5h-1.8a4.8 4.8 0 0 1-3.7-1.7l-4.2-5.1a1.6 1.6 0 0 1 2.3-2.2z"/></symbol>
+  <symbol id="i-kboom" viewBox="0 0 24 24"><path d="M12.5 2.3l1.9 4.2 4.7-2.1-1.3 4.9 4.1 1.7-3.8 2.7 2.5 4.3-5-.4-.6 4.5-3.3-3.5-3.6 3 .2-4.8-5-.1 3.1-3.7-4.1-2.7 4.9-1.3L4.7 4.6l4.9 1.7z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M3.5 20.5l1.4-4.3a8.3 8.3 0 1 1 3.2 3z"/><path d="M8.7 12h.01M12 12h.01M15.3 12h.01"/></symbol>
+  <symbol id="i-compartir" viewBox="0 0 24 24"><path d="M12 15V3.5M7.8 7.3L12 3.2l4.2 4.1M5 12v8h14v-8"/></symbol>
+</svg>
+
+<header class="cabecera" id="cabecera">
+  <div class="cabecera-in">
+    <h1 class="logo" id="logo"></h1>
+    <button class="icono" id="btn-sonido" data-accion="sonido" aria-label="Silenciar sonido" aria-pressed="false"><svg class="ico" aria-hidden="true"><use href="#i-sonido"/></svg></button>
+    <button class="icono" id="btn-carrito" data-accion="ver-carrito" aria-label="Ver carrito"><svg class="ico" aria-hidden="true"><use href="#i-carrito"/></svg><b id="globo" hidden>0</b></button>
+  </div>
+</header>
+
+<div id="app">
+  <main>
+    <section class="hero">
+      <div>
+        <h2 class="titular">¡Prende tu <em>fiesta</em> de fin de año!</h2>
+        <p class="gancho" id="gancho"></p>
+      </div>
+      <div>
+        <div class="cuenta" id="cuenta" hidden></div>
+        <ol class="pasos">
+          <li><svg class="ico" aria-hidden="true"><use href="#i-elige"/></svg><b>Elige</b></li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-carrito"/></svg><b>Agrega</b></li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-kboom"/></svg><b>¡KBOOM!</b><span>Pide por WhatsApp</span></li>
+        </ol>
+      </div>
+    </section>
+    <h2 class="subtitulo" id="productos">¿Qué vamos a tronar?</h2>
+    <div class="rejilla" id="rejilla"></div>
+  </main>
+  <footer>
+    <button class="btn linea" data-accion="compartir"><svg class="ico" aria-hidden="true"><use href="#i-compartir"/></svg>Compartir tienda</button>
+    <p id="pie-texto"></p>
+  </footer>
+</div>
+
+<button class="barra" id="barra" data-accion="ver-carrito"><span id="barra-texto"></span><span>Ver carrito ›</span></button>
+
+<div class="velo" id="velo"></div>
+
+<!-- Ficha de producto -->
+<section class="hoja capa" id="ficha" role="dialog" aria-modal="true" aria-labelledby="ficha-nombre" tabindex="-1">
+  <div class="manija"></div>
+  <button class="cerrar" data-accion="cerrar" aria-label="Cerrar"><svg class="ico" aria-hidden="true"><use href="#i-cerrar"/></svg></button>
+  <div class="cuerpo">
+    <div class="marco">
+      <button class="foto" data-accion="zoom" aria-label="Ampliar foto"><img id="ficha-foto" width="1200" height="1600" decoding="async" alt=""></button>
+      <span id="ficha-precio"></span>
+    </div>
+    <h2 id="ficha-nombre"></h2>
+    <p id="ficha-desc"></p>
+    <div class="fila" id="ficha-cantidad"><span>Cantidad</span>
+      <div class="contador" role="group" aria-label="Cantidad"><button data-accion="ficha-menos" aria-label="Uno menos">−</button><output id="ficha-n">1</output><button data-accion="ficha-mas" aria-label="Uno más">+</button></div>
+    </div>
+    <button class="btn" id="ficha-agregar" data-accion="ficha-agregar">Agregar al carrito</button>
+  </div>
+</section>
+
+<!-- Carrito en 2 pasos -->
+<section class="hoja capa" id="carrito" data-paso="1" role="dialog" aria-modal="true" aria-label="Carrito" tabindex="-1">
+  <div class="manija"></div>
+  <button class="cerrar" data-accion="cerrar" aria-label="Cerrar"><svg class="ico" aria-hidden="true"><use href="#i-cerrar"/></svg></button>
+  <div class="cab-hoja"><h2 id="titulo-carrito">Tu carrito</h2><button class="atras" id="atras" data-accion="atras" hidden>‹ Carrito</button></div>
+  <ol class="indicador"><li>1 Carrito</li><li>2 Tus datos</li></ol>
+  <div class="pasos-hoja">
+    <div class="paso" id="paso-1">
+      <div class="vacio" id="vacio"><p>Tu carrito está más vacío que una fiesta sin música 🎈</p><button class="btn" data-accion="seguir">Ver productos</button></div>
+      <ul class="cuerpo" id="lineas"></ul>
+      <div class="pie" id="pie-carrito">
+        <div class="mecha" id="mecha"></div>
+        <p class="suma"><span>Subtotal</span><b id="subtotal"></b></p>
+        <button class="btn" data-accion="continuar">Continuar</button>
+      </div>
+    </div>
+
+    <div class="paso" id="paso-2">
+      <form class="cuerpo" id="datos" novalidate>
+        <div class="campo" data-campo="nombre">
+          <label for="f-nombre">Nombre <i>*</i></label>
+          <input id="f-nombre" name="nombre" autocomplete="name" maxlength="60" enterkeyhint="next" required aria-describedby="e-nombre" placeholder="¿A nombre de quién?">
+          <p class="error" id="e-nombre"></p>
+        </div>
+
+        <fieldset class="campo"><legend>Entrega <i>*</i></legend>
+          <div class="opciones">
+            <label><input type="radio" name="entrega" value="domicilio" checked><span>🛵 A domicilio</span></label>
+            <label><input type="radio" name="entrega" value="recoger"><span>🏪 Paso a recoger</span></label>
+          </div>
+        </fieldset>
+        <p class="nota" data-si="entrega=recoger" id="donde-recoger"></p>
+
+        <fieldset class="campo"><legend>¿Cuándo? <i>*</i></legend>
+          <div class="opciones">
+            <label><input type="radio" name="cuando" value="ya" checked><span>⚡ Lo antes posible</span></label>
+            <label><input type="radio" name="cuando" value="fecha"><span>📅 Elegir fecha</span></label>
+          </div>
+        </fieldset>
+        <div class="campo" data-campo="fecha" data-si="cuando=fecha">
+          <label for="f-fecha">Fecha <i>*</i></label>
+          <div class="atajos" id="atajos"></div>
+          <input id="f-fecha" name="fecha" type="date" aria-describedby="e-fecha">
+          <p class="error" id="e-fecha"></p>
+        </div>
+        <fieldset class="campo" data-si="cuando=fecha"><legend>Horario</legend>
+          <div class="opciones">
+            <label><input type="radio" name="horario" value="Mañana"><span>Mañana</span></label>
+            <label><input type="radio" name="horario" value="Tarde"><span>Tarde</span></label>
+            <label><input type="radio" name="horario" value="Noche"><span>Noche</span></label>
+            <label><input type="radio" name="horario" value="Cualquier hora" checked><span>Cualquier hora</span></label>
+          </div>
+        </fieldset>
+
+        <div data-si="entrega=domicilio">
+          <div class="campo" data-campo="direccion">
+            <label for="f-direccion">Dirección <i>*</i></label>
+            <input id="f-direccion" name="direccion" autocomplete="street-address" maxlength="180" enterkeyhint="next" required aria-describedby="e-direccion" placeholder="Calle, número y colonia">
+            <p class="error" id="e-direccion"></p>
+          </div>
+          <div class="campo">
+            <label for="f-referencias">Referencias</label>
+            <input id="f-referencias" name="referencias" maxlength="180" enterkeyhint="next" placeholder="Color de casa, entre qué calles">
+          </div>
+          <div class="campo">
+            <button type="button" class="btn-ubicacion" id="btn-ubicacion" data-accion="ubicar">📍 Usar mi ubicación</button>
+            <p class="estado-ubi" id="estado-ubi" role="status"></p>
+          </div>
+        </div>
+
+        <p class="nota" id="nota-pago">💵 Pago solo en efectivo</p>
+        <div class="campo">
+          <label for="f-paga">¿Con cuánto pagas? <small>(para llevarte cambio)</small></label>
+          <input id="f-paga" name="paga" inputmode="decimal" autocomplete="off" maxlength="20" enterkeyhint="next" placeholder="Ej. 500" aria-describedby="pista-pago">
+          <p class="estado-ubi" id="pista-pago" role="status"></p>
+        </div>
+        <div class="campo">
+          <label for="f-notas">Notas <small>(opcional)</small></label>
+          <textarea id="f-notas" name="notas" rows="2" maxlength="300" placeholder="¿Algo más que debamos saber?"></textarea>
+        </div>
+
+        <div class="mini" id="mini"><div class="mecha" id="mini-mecha"></div><button type="button" class="mas" data-accion="seguir">+ Agregar más</button></div>
+
+        <dl class="resumen">
+          <div><dt>Subtotal</dt><dd id="r-subtotal"></dd></div>
+          <div><dt>Envío</dt><dd id="r-envio"></dd></div>
+          <div class="total"><dt>TOTAL</dt><dd id="r-total" aria-live="polite"></dd></div>
+        </dl>
+        <button type="button" class="btn-kboom" id="kboom" data-accion="kboom"><svg aria-hidden="true"><rect width="100%" height="100%" rx="24.5" pathLength="100"/></svg><b>¡KBOOM!</b> Pedir por WhatsApp</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- Foto a pantalla completa -->
+<div class="visor capa" id="visor" role="dialog" aria-modal="true" aria-label="Foto ampliada" tabindex="-1">
+  <img id="visor-foto" width="1200" height="1600" alt="" draggable="false">
+  <button class="cerrar" data-accion="cerrar" aria-label="Cerrar foto"><svg class="ico" aria-hidden="true"><use href="#i-cerrar"/></svg></button>
+  <p>Pellizca o toca dos veces para acercar</p>
+</div>
+
+<!-- Pantalla del pedido -->
+<section class="final capa" id="final" role="dialog" aria-modal="true" aria-labelledby="titulo-final" tabindex="-1">
+  <svg class="velocidad" id="velocidad" viewBox="-50 -50 100 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+  <div class="letrero" id="letrero" aria-hidden="true"></div>
+  <div class="mensaje-final" aria-live="polite"><h2 id="titulo-final">¡Pedido encendido!</h2><p id="texto-final">Abriendo WhatsApp…</p><div class="barra-chispas"><i id="relleno"></i></div></div>
+  <div class="acciones-final">
+    <a class="btn" id="abrir-wa" href="#"><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg>Abrir WhatsApp</a>
+    <button class="btn linea" id="btn-copiar" data-accion="copiar">Copiar pedido</button>
+    <button class="btn linea" data-accion="a-la-tienda">Volver a la tienda</button>
+  </div>
+</section>
+<div id="fragmentos" aria-hidden="true"></div>
+
+<div class="pregunta" id="pregunta" role="alertdialog" aria-modal="true" aria-labelledby="texto-pregunta" tabindex="-1">
+  <div>
+    <h2 id="texto-pregunta">¿Ya enviaste tu pedido por WhatsApp?</h2>
+    <button class="btn" data-accion="si-enviado">Sí, vaciar carrito</button>
+    <button class="btn linea" data-accion="no-enviado">Todavía no</button>
+  </div>
+</div>
+
+<div class="aviso" id="aviso" role="status"></div>
+<div class="solo-lector" id="vivo" aria-live="polite"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<script>
+"use strict";
+
+/* ═══════════════════════════════════════════════════════════════
+   1. CONFIG: lo único que necesitas editar
+   ═══════════════════════════════════════════════════════════════ */
+const CONFIG = {
+  NOMBRE: "KBOOM el alto",        // la primera palabra sale gigante; el resto, pequeño debajo
+  WHATSAPP: "19032201336",        // formato internacional, solo dígitos (sin +, espacios ni guiones)
+  MINIMO_ENVIO_GRATIS: 250,       // desde este subtotal el envío es gratis (si lo cambias, corrige también las 2 descripciones de hasta arriba)
+  COSTO_ENVIO: 50,                // solo a domicilio y solo si no se llega al mínimo; al recoger nunca se cobra
+  PAGO: "Efectivo",               // único método: al recibir o al recoger
+  DIRECCION_RECOGER: "",          // vacía = "Te mandamos la ubicación por WhatsApp"
+  URL_SITIO: "",                  // al publicar, ej. "https://tu-sitio.com" (cambia también og:image, hasta arriba)
+  EMOJIS_EN_MENSAJE: true,        // false = el mensaje de WhatsApp va sin emojis
+
+  // EL NOMBRE DEL ARCHIVO ES EL PRECIO: img/50.jpg = $50 · img/50b.jpg = otro de $50 · img/3.99.jpg = $3.99
+  // Miles sin coma: img/1250.jpg = $1,250. Escribe la ruta igual que el archivo, con sus mayúsculas y minúsculas.
+  // Opcionales:  precio: 45  (manda sobre el nombre del archivo)  ·  etiqueta: "Nuevo", "Más pedido" o "Agotado"
+  PRODUCTOS: [
+    { nombre: "Cebollitas",      foto: "img/3.jpeg",  descripcion: "Sueltas" },
+    { nombre: "Hulk",            foto: "img/5.jpeg",  descripcion: "Barrilitos verdes de mecha amarilla. ¡No los hagas enojar!" },
+    { nombre: "R-15",            foto: "img/5b.jpeg", descripcion: "Todo de negro y con mecha amarilla: este no vino a platicar." },
+    { nombre: "Bob Esponja",     foto: "img/6.jpeg",  descripcion: "¿Están listos, chicos? Paquetitos amarillos con mecha rosa." },
+    { nombre: "Palomitas luces", foto: "img/7.jpeg",  descripcion: "Picos metálicos de mil colores: brillan antes de prenderlos." },
+    { nombre: "Volcán",          foto: "img/7b.jpeg", descripcion: "Conos brillantes con estrellitas. Tu erupción de bolsillo." },
+    { nombre: "Olla chica",      foto: "img/10.jpeg", descripcion: "Chiquita pero picosa, con su tapita de colores." },
+    { nombre: "Trabucos",        foto: "img/12.jpeg", descripcion: "De pie y con estrellas: traen cracker y luz de color." },
+    { nombre: "Cebollitas",      foto: "img/40.jpeg", descripcion: "Bolsa" },
+  ],
+};
+
+/* ═══════════════════════════════════════════════════════════════
+   2. UTILIDADES
+   ═══════════════════════════════════════════════════════════════ */
+if (CONFIG.URL_SITIO && !/^https?:/i.test(CONFIG.URL_SITIO)) CONFIG.URL_SITIO = "https://" + CONFIG.URL_SITIO;
+const $ = (s, en = document) => en.querySelector(s);
+const $$ = (s, en = document) => [...en.querySelectorAll(s)];
+const azar = (a, b) => a + Math.random() * (b - a);
+const unoDe = lista => lista[Math.floor(Math.random() * lista.length)];
+const limitar = (n, min, max) => Math.min(max, Math.max(min, n));
+const dos = n => String(n).padStart(2, "0");
+const escapar = t => String(t).replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`);
+const centro = el => { const r = el.getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2, r }; };
+const paneo = x => limitar(x / innerWidth * 2 - 1, -1, 1) * .8;
+const vibrar = patron => { try { navigator.vibrate?.(patron); } catch {} };   // el iPhone no vibra: se ignora
+const calmo = matchMedia("(prefers-reduced-motion: reduce)");
+const enPanel = matchMedia("(min-width: 900px)");
+const DIRECCION_TIENDA = location.href.split(/[?#]/)[0];
+
+// Guardado en el navegador: si está bloqueado o lleno, la tienda sigue funcionando sin él
+const memoria = {
+  leer(clave, defecto, donde = "localStorage") { try { return JSON.parse(window[donde].getItem("kboom." + clave)) ?? defecto; } catch { return defecto; } },
+  guardar(clave, valor, donde = "localStorage") { try { window[donde].setItem("kboom." + clave, JSON.stringify(valor)); } catch {} },
+};
+
+// Llama a f(k) en cada cuadro, con k de 0 a 1
+const animar = (ms, f) => new Promise(listo => {
+  let inicio;
+  requestAnimationFrame(function cuadro(t) {
+    inicio ??= t;
+    const k = Math.min((t - inicio) / ms, 1);
+    f(k);
+    if (k < 1) requestAnimationFrame(cuadro); else listo();
+  });
+});
+
+const aCentavos = n => Math.round(n * 100) / 100;                              // 3 × 3.99 = 11.97, no 11.969999
+const pesos = n => "$" + aCentavos(n).toLocaleString("en-US", { minimumFractionDigits: Number.isInteger(aCentavos(n)) ? 0 : 2 });
+// Solo toca lo que cambió: varios son regiones que el lector de pantalla lee en voz alta
+const poneTexto = (el, t) => { if (el.textContent !== String(t)) el.textContent = t; };
+const articulos = n => `${n} artículo${n === 1 ? "" : "s"}`;
+
+function precioDesdeArchivo(ruta) {
+  const numero = ruta.split("/").pop().replace(/\.(jpe?g|png)$/i, "").match(/\d+(?:[.,]\d+)?/);
+  return numero ? Number(numero[0].replace(",", ".")) : NaN;
+}
+
+// Fecha LOCAL en formato AAAA-MM-DD (toISOString daría la fecha de Londres)
+const fechaLocal = (d = new Date()) => `${d.getFullYear()}-${dos(d.getMonth() + 1)}-${dos(d.getDate())}`;
+
+function fechaLarga(iso) {
+  const [a, m, d] = iso.split("-").map(Number);
+  const t = new Intl.DateTimeFormat("es-MX", { weekday: "long", day: "numeric", month: "long" }).format(new Date(a, m - 1, d)).replace(",", "");
+  return t[0].toUpperCase() + t.slice(1);
+}
+
+async function copiar(texto) {
+  try { await navigator.clipboard.writeText(texto); }
+  catch {                                                                       // sin https o navegador viejo
+    const t = document.createElement("textarea");
+    t.value = texto; t.className = "solo-lector";
+    document.body.append(t); t.select();
+    const bien = document.execCommand("copy");
+    t.remove();
+    if (!bien) throw new Error("copiar");
+  }
+}
+
+let relojAviso;
+function avisar(texto) {
+  const a = $("#aviso");
+  a.textContent = texto; a.classList.add("visible");
+  clearTimeout(relojAviso);
+  relojAviso = setTimeout(() => a.classList.remove("visible"), 2600);
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   3. MOTOR DE FUEGOS ARTIFICIALES (Canvas 2D)
+   ═══════════════════════════════════════════════════════════════ */
+const fuegos = (() => {
+  const TOPE = matchMedia("(max-width: 899px)").matches ? 600 : 1000;           // partículas vivas a la vez
+  const RASTRO = 12;                                                            // puntos que recuerda cada estela
+  const COLORES = ["#FF2E88", "#FFC23D", "#2EE6FF", "#FFF6E5", "#A86BFF", "#7DFF6A"];
+  const [ROSA, DORADO, CIAN, CREMA, VIOLETA, VERDE] = COLORES.keys();
+  const VUELTA = Math.PI * 2, CIELO = 0, FX = 1;
+
+  const lienzos = [$("#cielo"), $("#fx")], pinceles = lienzos.map(c => c.getContext("2d"));
+  let W = 0, H = 0, dpr = 0, calidad = 1, estrellas = [];
+
+  // Resplandores dibujados una sola vez por color (shadowBlur por partícula sería lentísimo)
+  const sprite = tonos => {
+    const c = document.createElement("canvas"), g = c.getContext("2d");
+    c.width = c.height = 64;
+    const d = g.createRadialGradient(32, 32, 0, 32, 32, 32);
+    tonos.forEach(([en, color]) => d.addColorStop(en, color));
+    g.fillStyle = d; g.fillRect(0, 0, 64, 64);
+    return c;
+  };
+  const brillos = COLORES.map(c => sprite([[0, "#fff"], [.13, "#fff"], [.28, c + "cc"], [.58, c + "30"], [1, c + "00"]]));
+  const nube = sprite([[0, "rgba(214,204,232,.6)"], [.5, "rgba(190,178,214,.25)"], [1, "rgba(190,178,214,0)"]]);
+
+  // Partículas recicladas
+  const libres = Array.from({ length: TOPE }, () => ({ hx: new Float32Array(RASTRO), hy: new Float32Array(RASTRO) }));
+  const vivas = [], cohetes = [], ondas = [];
+  const BASE = { capa: FX, x: 0, y: 0, vx: 0, vy: 0, g: 240, roce: 1.4, vida: 0, dura: 1, tam: 3, color: DORADO, alfa: 1, titila: false, rastro: 0, reloj: 0, n: 0, divide: false, humo: false, meta: null };
+  const nace = datos => { const p = libres.pop(); if (p) vivas.push(Object.assign(p, BASE, datos)); };
+
+  function medir() {
+    const w = lienzos[FX].clientWidth, h = lienzos[FX].clientHeight, d = Math.min(devicePixelRatio || 1, 2);
+    if (w === W && h === H && d === dpr) return;
+    W = w; H = h; dpr = d;
+    lienzos.forEach((c, i) => { c.width = W * dpr; c.height = H * dpr; pinceles[i].setTransform(dpr, 0, 0, dpr, 0, 0); pinceles[i].lineCap = "round"; });
+    estrellas = Array.from({ length: Math.min(240, W * H / 3800) }, () => ({ x: azar(0, W), y: azar(0, H), t: Math.random() < .1 ? azar(9, 15) : azar(1, 2.1), a: azar(.35, .95), f: azar(0, VUELTA), v: azar(.6, 2.4) }));
+  }
+
+  function mover(p, dt) {                                                       // false = se apagó
+    if ((p.vida += dt) >= p.dura) return false;
+    if (p.meta) {                                                               // partícula que dibuja una letra
+      const m = p.meta, k = p.vida / m.llega;
+      if (k < 1) { const e = 1 - (1 - k) ** 3; p.x = m.x0 + (m.x - m.x0) * e; p.y = m.y0 + (m.y - m.y0) * e; }
+      else if (p.vida < m.suelta) { p.x = m.x; p.y = m.y; }
+      else { p.meta = null; p.vx = azar(-24, 24); p.vy = azar(-30, 10); p.g = 150; }
+      return true;
+    }
+    const f = Math.exp(-p.roce * dt);
+    p.vx *= f; p.vy = p.vy * f + p.g * dt;
+    p.x += p.vx * dt; p.y += p.vy * dt;
+    if (p.rastro && (p.reloj += dt) >= p.rastro) {
+      p.reloj = 0;
+      p.hx.copyWithin(1, 0); p.hy.copyWithin(1, 0);
+      p.hx[0] = p.x; p.hy[0] = p.y;
+      if (p.n < RASTRO) p.n++;
+    }
+    if (p.divide && p.vida > p.dura * .5) {                                     // crossette: cada chispa se abre en cruz
+      const a = Math.atan2(p.vy, p.vx) + Math.PI / 4;
+      for (let i = 0; i < 4; i++) nace({ capa: p.capa, x: p.x, y: p.y, vx: Math.cos(a + i * Math.PI / 2) * p.divide, vy: Math.sin(a + i * Math.PI / 2) * p.divide, g: 80, roce: 1.9, dura: azar(.5, .8), tam: 2.6, color: p.color, alfa: p.alfa, rastro: .016 });
+      return false;
+    }
+    return true;
+  }
+
+  function pintar(p) {
+    const g = pinceles[p.capa], k = p.vida / p.dura;
+    let a = p.alfa * (k < .55 ? 1 : 1 - (k - .55) / .45);
+    if (p.humo) {
+      const s = p.tam * (1 + k * 2.4) * 2;
+      g.globalAlpha = a; g.drawImage(nube, p.x - s / 2, p.y - s / 2, s, s);
+      return;
+    }
+    if (p.titila && k > .3 && Math.random() < .4) a *= .25;
+    if (p.n > 1) {                                                              // estela en 3 tramos, de la cabeza a la cola
+      g.strokeStyle = COLORES[p.color];
+      for (let t = 0; t < 3; t++) {
+        const de = Math.floor(t * p.n / 3), a1 = Math.min(p.n - 1, Math.floor((t + 1) * p.n / 3));
+        g.globalAlpha = a * [.75, .4, .16][t]; g.lineWidth = p.tam * [.8, .55, .35][t];
+        g.beginPath();
+        g.moveTo(t ? p.hx[de] : p.x, t ? p.hy[de] : p.y);
+        for (let i = de; i <= a1; i++) g.lineTo(p.hx[i], p.hy[i]);
+        g.stroke();
+      }
+    }
+    const s = p.tam * 5.4 * (1 - k * .35);
+    g.globalAlpha = a; g.drawImage(brillos[p.color], p.x - s / 2, p.y - s / 2, s, s);
+  }
+
+  function pintarCielo(t) {
+    const g = pinceles[CIELO];
+    g.globalCompositeOperation = "source-over";
+    g.clearRect(0, 0, W, H);
+    g.fillStyle = "#FFF6E5";
+    for (const e of estrellas) {
+      g.globalAlpha = e.a * (calmo.matches ? .8 : .3 + .7 * (.5 + .5 * Math.sin(t * e.v + e.f)));
+      if (e.t > 4) g.drawImage(brillos[CREMA], e.x, e.y, e.t, e.t); else g.fillRect(e.x, e.y, e.t, e.t);
+    }
+  }
+
+  let id = 0, antes = 0, vuelta = 0, suma = 0, cuadros = 0, sucio = false, proximo = 0, quieto = false;
+  function cuadro(ahora) {
+    id = requestAnimationFrame(cuadro);
+    const real = ahora - antes, ms = Math.min(real, 50), dt = ms / 1000;        // real: para lo que va sincronizado con el espectáculo
+    antes = ahora;
+
+    // Calidad adaptable: si el cuadro promedio pasa de 22 ms, baja las partículas al 60% y luego al 40%
+    if (vivas.length > 80) {
+      suma += ms; cuadros++;
+      if (suma > 400) { if (suma / cuadros > 22) calidad = calidad > .6 ? .6 : .4; suma = cuadros = 0; }
+    }
+
+    // Fuegos lejanos, tenues y sin sonido
+    if (ahora > proximo) {
+      if (proximo && !quieto && !calmo.matches) {
+        const x = azar(.08, .92) * W;
+        lanzar({ capa: CIELO, alfa: .4, x0: x, y0: H, x: x + azar(-50, 50), y: azar(.08, .55) * H, ms: azar(900, 1300), alLlegar: (x, y) => estallar(x, y, { capa: CIELO, alfa: .42, escala: .42 }) });
+      }
+      proximo = ahora + azar(4000, 8000);
+    }
+
+    for (let i = vivas.length - 1; i >= 0; i--) {
+      const p = vivas[i];
+      if (!mover(p, dt)) { vivas[i] = vivas[vivas.length - 1]; vivas.pop(); libres.push(p); }
+    }
+
+    const usa = [false, ondas.length > 0];
+    for (const p of vivas) usa[p.capa] = true;
+    for (const c of cohetes) usa[c.capa] = true;
+    if (usa[CIELO] || (!quieto && ++vuelta % 3 === 0)) pintarCielo(ahora / 1000);   // solo estrellas: 1 de cada 3 cuadros basta
+    if (usa[FX] || sucio) pinceles[FX].clearRect(0, 0, W, H);
+    sucio = usa[FX];
+    if (!usa[CIELO] && !usa[FX]) return;
+
+    const g = pinceles[FX];
+    g.globalCompositeOperation = "source-over";
+    for (const p of vivas) if (p.humo) pintar(p);
+    for (const c of pinceles) c.globalCompositeOperation = "lighter";
+    for (let i = ondas.length - 1; i >= 0; i--) {
+      const o = ondas[i], k = (o.t += real) / 560;
+      if (k >= 1) { ondas.splice(i, 1); continue; }
+      const r = o.r * (1 - (1 - k) ** 3);
+      [[26, ROSA, .35], [9, CREMA, .9]].forEach(([ancho, color, a]) => { g.globalAlpha = a * (1 - k) ** 1.5; g.lineWidth = ancho * (1 - k) + 1; g.strokeStyle = COLORES[color]; g.beginPath(); g.arc(o.x, o.y, r, 0, VUELTA); g.stroke(); });
+    }
+    for (const p of vivas) if (!p.humo) pintar(p);
+    for (let i = cohetes.length - 1; i >= 0; i--) {
+      const c = cohetes[i], k = Math.min((c.t += real) / c.ms, 1), e = 1 - (1 - k) ** 2;
+      const x = c.x0 + (c.x - c.x0) * e + Math.sin(k * 15) * 2.5 * (1 - k), y = c.y0 + (c.y - c.y0) * e;
+      for (c.eco += ms; c.eco > 20; c.eco -= 20) nace({ capa: c.capa, x: x + azar(-2, 2), y: y + azar(2, 12), vx: azar(-24, 24), vy: azar(40, 150), g: 120, roce: 2, dura: azar(.2, .5), tam: 2.2, alfa: c.alfa });
+      const l = pinceles[c.capa];
+      l.globalAlpha = c.alfa; l.drawImage(brillos[DORADO], x - 15, y - 15, 30, 30);
+      c.alMover?.(x, y);
+      if (k === 1) { cohetes.splice(i, 1); c.alLlegar?.(c.x, c.y); }
+    }
+  }
+
+  function lanzar(c) { cohetes.push({ capa: FX, alfa: 1, ms: 600, t: 0, eco: 0, ...c }); }
+
+  function estallar(x, y, { tipo = unoDe(["peonia", "anillo", "crisantemo", "sauce", "crossette"]), color = unoDe([ROSA, DORADO, CIAN, VIOLETA, VERDE]), escala = 1, capa = FX, alfa = 1 } = {}) {
+    const V = limitar(Math.min(W, H) * .95, 250, 560) * escala;
+    const cuantas = n => Math.round(n * calidad * (capa === FX ? (TOPE > 600 ? 1 : .74) : .5));
+    const chispa = (vx, vy, mas) => nace({ capa, x, y, vx, vy, color, alfa, ...mas });
+    const esfera = (n, v, mas) => { for (let i = cuantas(n); i--;) { const a = azar(0, VUELTA), r = v * Math.sqrt(1 - azar(-1, 1) ** 2); chispa(Math.cos(a) * r, Math.sin(a) * r, mas()); } };
+    nace({ capa, x, y, g: 0, dura: .2, tam: 30 * escala, color: CREMA, alfa });  // fogonazo
+    if (tipo === "peonia") {
+      esfera(58, V, () => ({ dura: azar(.9, 1.4), roce: 1.9, g: 90, tam: 3.4 }));
+      esfera(18, V * .45, () => ({ dura: azar(.7, 1), roce: 1.9, g: 70, tam: 2.8, color: CREMA }));
+    } else if (tipo === "anillo") {
+      const n = cuantas(40), aplana = azar(.35, 1), giro = azar(0, Math.PI);
+      for (let i = 0; i < n; i++) { const a = i / n * VUELTA, u = Math.cos(a) * V, v = Math.sin(a) * V * aplana; chispa(u * Math.cos(giro) - v * Math.sin(giro), u * Math.sin(giro) + v * Math.cos(giro), { dura: azar(1, 1.25), roce: 1.8, g: 80, tam: 3.4 }); }
+      esfera(16, V * .35, () => ({ dura: .8, roce: 1.8, g: 60, tam: 2.6, color: DORADO, titila: true }));
+    } else if (tipo === "crisantemo") {
+      esfera(46, V * 1.05, () => ({ dura: azar(1.1, 1.6), roce: 1.6, g: 85, tam: 2.9, rastro: .018, titila: true }));
+    } else if (tipo === "sauce") {
+      esfera(40, V * .85, () => ({ dura: azar(1.7, 2.5), roce: 1.6, g: 78, tam: 2.4, rastro: .045, color: DORADO, titila: true }));
+    } else {
+      esfera(13, V * .85, () => ({ dura: azar(.8, .95), roce: .9, g: 70, tam: 3.4, rastro: .016, divide: V * .42 }));
+    }
+  }
+
+  // Muestrea los píxeles de una palabra y manda una partícula a cada punto
+  async function escribir(texto, x, y, { ancho, color = DORADO, llega = .5, suelta = 1.35, dura = 2 }) {
+    await Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 300))]);         // espera las letras, pero no detiene el espectáculo
+    const c = document.createElement("canvas"), g = c.getContext("2d", { willReadFrequently: true });
+    const letra = t => `${t}px Bungee, "Arial Black", Impact, sans-serif`;
+    g.font = letra(100);
+    const t = 100 * ancho / g.measureText(texto).width;
+    const w = c.width = Math.ceil(ancho), h = c.height = Math.ceil(t * 1.2);
+    g.font = letra(t); g.textAlign = "center"; g.textBaseline = "middle"; g.fillText(texto, w / 2, h / 2);
+    const px = g.getImageData(0, 0, w, h).data;
+    let llenos = 0;
+    for (let i = 3; i < px.length; i += 4) if (px[i] > 127) llenos++;
+    const paso = Math.max(2.5, Math.sqrt(llenos / (TOPE * .42 * calidad)));
+    for (let j = paso / 2, fila = 0; j < h; j += paso, fila++)
+      for (let i = fila % 2 ? paso : paso / 2; i < w; i += paso)
+        if (px[(Math.floor(j) * w + Math.floor(i)) * 4 + 3] > 127)
+          nace({ x, y, color: Math.random() < .25 ? CREMA : color, tam: paso * .31, dura: dura + azar(-.25, .25), meta: { x0: x, y0: y, x: x - w / 2 + i, y: y - h / 2 + j, llega: llega * azar(.7, 1), suelta } });
+  }
+
+  function chispas(x, y, n, { v = 190, tam = 2.4, dura = .5, g = 420, arriba = 0, ancho = 0, alto = 0, colores = [DORADO, DORADO, CREMA, ROSA] } = {}) {
+    for (let i = Math.ceil(n * (calmo.matches ? .15 : calidad)); i--;) {
+      const a = azar(0, VUELTA), r = v * azar(.2, 1);
+      nace({ x: x + azar(-ancho, ancho) / 2, y: y + azar(-alto, alto) / 2, vx: Math.cos(a) * r, vy: Math.sin(a) * r - arriba, g, roce: 2.2, dura: dura * azar(.55, 1.2), tam: tam * azar(.7, 1.3), color: unoDe(colores), titila: true });
+    }
+  }
+
+  function humo(x, y, ancho) {
+    for (let i = 16; i--;) nace({ humo: true, x: x + azar(-ancho, ancho) / 2, y: y + azar(-10, 10), vx: azar(-22, 22), vy: azar(-110, -40), g: -20, roce: 1.1, dura: azar(.8, 1.5), tam: azar(11, 20), alfa: .75 });
+  }
+
+  const seguir = () => { if (!id) { antes = performance.now(); id = requestAnimationFrame(cuadro); } };
+  const parar = () => { cancelAnimationFrame(id); id = 0; };
+
+  return {
+    ROSA, DORADO, CIAN, CREMA, VIOLETA, VERDE, lanzar, estallar, escribir, chispas, humo,
+    onda: (x, y) => ondas.push({ x, y, t: 0, r: Math.hypot(W, H) * .6 }),
+    limpiar() { vivas.forEach(p => { p.dura = 0; }); cohetes.length = 0; },
+    cieloQuieto(si) { quieto = si; },                                           // con una hoja abierta el cielo no se ve: ahorra batería
+    get vivas() { return vivas.length; },
+    arrancar() {
+      medir(); seguir();
+      addEventListener("resize", medir);
+      addEventListener("pageshow", seguir);
+      document.addEventListener("visibilitychange", () => document.hidden ? parar() : seguir());
+    },
+  };
+})();
+
+/* ═══════════════════════════════════════════════════════════════
+   4. SONIDO (Web Audio, sin archivos)
+   ═══════════════════════════════════════════════════════════════ */
+const sonido = (() => {
+  const VOLUMEN = .5;
+  let ctx, salida, ruido, chasquidos, mudo = memoria.leer("mudo", false) === true;
+
+  const muestra = (segundos, f) => { const b = ctx.createBuffer(1, ctx.sampleRate * segundos, ctx.sampleRate), d = b.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = f(i); return b; };
+
+  function despertar() {                                                        // solo se llama desde un toque
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return;
+    try {
+      if (!ctx) {
+        ctx = new AC();
+        salida = ctx.createGain();
+        salida.gain.value = mudo ? 0 : VOLUMEN;
+        salida.connect(ctx.createDynamicsCompressor()).connect(ctx.destination);
+        ruido = muestra(2, () => Math.random() * 2 - 1);
+        let golpe = 0;
+        chasquidos = muestra(1.5, () => { if (Math.random() < .0011) golpe = azar(.3, 1); golpe *= .985; return (Math.random() * 2 - 1) * golpe; });
+      }
+      if (ctx.state !== "running") ctx.resume().catch(() => {});
+    } catch { ctx = null; }
+  }
+
+  const canal = pan => {
+    if (!ctx.createStereoPanner) return salida;
+    const p = ctx.createStereoPanner();
+    p.pan.value = pan; p.connect(salida);
+    return p;
+  };
+  const volumen = (destino, pico, t, dur, ataque = .005) => {
+    const g = ctx.createGain();
+    g.gain.setValueAtTime(.0001, t);
+    g.gain.exponentialRampToValueAtTime(pico, t + ataque);
+    if (ataque > .01) g.gain.setValueAtTime(pico, t + dur * .75);               // los sonidos largos se sostienen y luego se apagan
+    g.gain.exponentialRampToValueAtTime(.0001, t + dur);
+    g.connect(destino);
+    return g;
+  };
+  const nota = (destino, tipo, f0, f1, t, dur, pico, ataque) => {
+    const o = ctx.createOscillator();
+    o.type = tipo;
+    o.frequency.setValueAtTime(f0, t);
+    o.frequency.exponentialRampToValueAtTime(f1, t + dur);
+    o.connect(volumen(destino, pico, t, dur, ataque));
+    o.start(t); o.stop(t + dur + .05);
+  };
+  const soplo = (destino, fuente, filtro, f0, f1, t, dur, pico, ataque) => {
+    const s = ctx.createBufferSource(), f = ctx.createBiquadFilter();
+    s.buffer = fuente; s.loop = true;
+    f.type = filtro;
+    f.frequency.setValueAtTime(f0, t);
+    f.frequency.exponentialRampToValueAtTime(f1, t + dur);
+    s.connect(f).connect(volumen(destino, pico, t, dur, ataque));
+    s.start(t, Math.random()); s.stop(t + dur + .05);
+  };
+  const suena = f => (pan = 0, ...resto) => { if (ctx && !mudo) try { f(canal(pan), ctx.currentTime + .005, ...resto); } catch {} };
+
+  return {
+    despertar,
+    get mudo() { return mudo; },
+    alternar() {
+      mudo = !mudo;
+      memoria.guardar("mudo", mudo);
+      if (ctx) salida.gain.setTargetAtTime(mudo ? 0 : VOLUMEN, ctx.currentTime, .02);
+    },
+    pausa(si) { if (ctx) (si ? ctx.suspend() : ctx.resume()).catch(() => {}); },
+    lanzamiento: suena((c, t, dur = .6) => { nota(c, "sine", 420, 1900, t, dur, .07, .06); soplo(c, ruido, "bandpass", 900, 3200, t, dur, .05, .06); }),
+    // Más aire que golpe: la bocina de un celular no reproduce los 60 Hz, y con puro grave el ¡KBOOM! sonaba más bajo que el ¡FSSS!
+    boom: suena((c, t, fuerza = 1) => { soplo(c, ruido, "lowpass", 3200, 70, t, .5 + fuerza, fuerza * 3); nota(c, "sine", 130, 42, t, .25 + fuerza * .5, fuerza * .6); if (fuerza > .8) nota(c, "triangle", 60, 34, t, 1.1, .5); }),
+    crackle: suena((c, t, dur = .8, fuerza = .5) => soplo(c, chasquidos, "highpass", 2200, 1500, t, dur, fuerza, .02)),
+    pop: suena((c, t) => { nota(c, "sine", 300, 1050, t, .1, .5); nota(c, "triangle", 1500, 700, t + .03, .06, .12); }),
+    fsss: suena((c, t) => { soplo(c, ruido, "bandpass", 5200, 480, t, .95, .42, .03); soplo(c, chasquidos, "bandpass", 2400, 900, t, .7, .35); }),
+    acorde: suena((c, t) => [523.25, 659.25, 783.99, 1046.5, 1318.5].forEach((f, i) => nota(c, "triangle", f, f, t + i * .075, 1.5, .17))),
+  };
+})();
+
+/* ═══════════════════════════════════════════════════════════════
+   5. PIEZAS DE CÓMIC
+   ═══════════════════════════════════════════════════════════════ */
+const puntas = (n, rx, ry, hondo = .74, irregular = .13) => Array.from({ length: n * 2 }, (_, i) => {
+  const a = i * Math.PI / n - Math.PI / 2, r = (i % 2 ? hondo : 1) * azar(1 - irregular, 1);
+  return `${(Math.cos(a) * rx * r).toFixed(1)},${(Math.sin(a) * ry * r).toFixed(1)}`;
+}).join(" ");
+
+const pegarPrecio = n => `<span class="precio" style="--l:${pesos(n).length}"><svg viewBox="-50 -50 100 100" aria-hidden="true"><polygon points="${puntas(12, 47, 47, .78, .09)}"/></svg>${pesos(n)}</span>`;
+
+function vineta(texto, { tam = 60, picos = 13, fondo = "#FFC23D", letra = "#FF2E88", borde = 5 } = {}) {
+  const rx = 34 + texto.length * tam * .31, ry = tam * 1.12, p = puntas(picos, rx, ry);
+  return `<svg class="vineta" viewBox="${-rx - 6} ${-ry - 6} ${rx * 2 + 18} ${ry * 2 + 20}">
+    <polygon points="${p}" transform="translate(6 8)" fill="#140A26"/>
+    <polygon points="${p}" fill="${fondo}"/>
+    <polygon points="${p}" fill="url(#trama)" stroke="#140A26" stroke-width="${borde}" stroke-linejoin="round"/>
+    <text y="${tam * .35}" font-size="${tam}" fill="${letra}" stroke-width="${tam * .17}">${texto}</text></svg>`;
+}
+
+function pegatina(texto, x, y, { ancho = 130, ms = 600, giro = -8, ...estilo } = {}) {
+  const el = document.createElement("div");
+  el.className = "pegatina";
+  el.style.cssText = `left:${limitar(x, ancho / 2 + 6, innerWidth - ancho / 2 - 6)}px;top:${y}px;width:${ancho}px`;
+  el.innerHTML = vineta(texto, estilo);
+  document.body.append(el);
+  const en = (s, g, mas) => ({ transform: `scale(${s}) rotate(${g}deg)`, ...mas });
+  el.animate(calmo.matches
+    ? { opacity: [0, 1, 1, 0], transform: Array(4).fill(`rotate(${giro}deg)`) }
+    : [en(0, giro - 25), en(1.2, giro, { offset: .22 }), en(1, giro, { offset: .36, opacity: 1 }), en(1, giro, { offset: .8, opacity: 1 }), en(.7, giro + 8, { opacity: 0 })],
+  { duration: ms }).onfinish = () => el.remove();
+}
+
+const temblar = (el, px = 8, ms = 400) => {
+  if (calmo.matches) return;
+  el.animate(Array.from({ length: 9 }, (_, i) => {
+    const f = px * (1 - i / 9);
+    return { transform: i % 8 ? `translate(${azar(-f, f)}px,${azar(-f, f) * .7}px) rotate(${azar(-f, f) / 14}deg)` : "none" };
+  }), ms);
+};
+
+/* ═══════════════════════════════════════════════════════════════
+   6. CARRITO: datos y cuentas
+   ═══════════════════════════════════════════════════════════════ */
+const productos = CONFIG.PRODUCTOS.map((p, i, todos) => {
+  const foto = p.foto || "", precio = p.precio ?? precioDesdeArchivo(foto);
+  const gemelos = todos.slice(0, i).filter(o => (o.foto || "") === foto).length;          // pieza y caja pueden compartir la foto
+  // Dos productos con el mismo nombre se distinguen por su descripción: "Cebollitas (Bolsa)"
+  const variante = CONFIG.PRODUCTOS.filter(o => o.nombre === p.nombre).length > 1 ? p.descripcion || pesos(precio) : "";
+  return { ...p, foto, id: foto + (gemelos ? "#" + gemelos : ""), precio, variante, completo: variante ? `${p.nombre} (${variante})` : p.nombre, agotado: /^\s*agotado\s*$/i.test(p.etiqueta) || !(precio > 0) };
+});
+const producto = id => productos.find(p => p.id === id);
+
+const MAXIMO = 99;
+const carrito = new Map();                                                      // id del producto → cantidad
+function leerCarrito() {                                                        // al abrir y al volver: otra pestaña pudo cambiarlo
+  const guardado = memoria.leer("carrito", null);
+  if (!guardado) return;                                                        // sin guardado manda lo que hay en pantalla
+  carrito.clear();
+  for (const [id, n] of Object.entries(guardado))
+    if (Number.isInteger(n) && n > 0 && producto(id) && !producto(id).agotado) carrito.set(id, Math.min(n, MAXIMO));
+}
+leerCarrito();
+
+function cuenta() {
+  const lineas = productos.filter(p => carrito.has(p.id)).map(p => ({ p, n: carrito.get(p.id), total: aCentavos(p.precio * carrito.get(p.id)) }));
+  return { lineas, piezas: lineas.reduce((s, l) => s + l.n, 0), subtotal: aCentavos(lineas.reduce((s, l) => s + l.total, 0)) };
+}
+
+function calcular(subtotal, entrega) {
+  const envio = entrega === "domicilio" && subtotal < CONFIG.MINIMO_ENVIO_GRATIS ? CONFIG.COSTO_ENVIO : 0;
+  return { envio, total: aCentavos(subtotal + envio) };
+}
+
+let movido = 0;                                                                 // cuándo cambió lo que hay debajo del dedo
+function poner(id, n) {
+  n = limitar(n, 0, MAXIMO);
+  if (!n === carrito.has(id)) movido = performance.now();                       // entra o sale un renglón: los demás se recorren
+  if (n) carrito.set(id, n); else carrito.delete(id);
+  memoria.guardar("carrito", Object.fromEntries(carrito));
+  pintar();
+  const { piezas, subtotal } = cuenta();
+  $("#vivo").textContent = piezas ? `${articulos(piezas)}, subtotal ${pesos(subtotal)}` : "Carrito vacío";
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   7. PANTALLA: se dibuja una vez y luego solo se actualizan números
+   ═══════════════════════════════════════════════════════════════ */
+const datos = $("#datos");
+const contador = p => `<div class="contador" role="group" aria-label="Cantidad de ${escapar(p.completo)}"><button type="button" data-accion="menos" aria-label="Uno menos">−</button><output>1</output><button type="button" data-accion="mas" aria-label="Uno más">+</button></div>`;
+const imagen = (p, extra) => `<img src="${escapar(p.foto)}" alt="${escapar(p.completo)}" width="1200" height="1600" decoding="async" ${extra}>`;
+
+function dibujar() {
+  const [grande, ...resto] = CONFIG.NOMBRE.split(" ");
+  $("#logo").innerHTML = `<svg aria-hidden="true"><use href="#estrella"/></svg><b><i>${escapar(grande[0])}</i>${escapar(grande.slice(1))}</b> <small>${escapar(resto.join(" "))}</small>`;
+  $("#gancho").innerHTML = `Envío <b>GRATIS</b> desde ${pesos(CONFIG.MINIMO_ENVIO_GRATIS)} · Pago en efectivo`;
+  $("#pie-texto").textContent = `${CONFIG.NOMBRE} · Pago solo en efectivo`;
+  $("#donde-recoger").textContent = "🏪 " + (CONFIG.DIRECCION_RECOGER || "Te mandamos la ubicación por WhatsApp");
+  if (CONFIG.URL_SITIO) try { $('meta[property="og:image"]').content = new URL("img/7.jpeg", CONFIG.URL_SITIO.replace(/\/*$/, "/")).href; } catch {}   // mal escrita: la tienda abre igual
+
+  $("#rejilla").innerHTML = productos.map((p, i) => `
+    <article class="tarjeta" data-id="${escapar(p.id)}">
+      <button class="foto" data-accion="ver" aria-label="Ver ${escapar(p.completo)}">
+        ${imagen(p, i < 2 ? 'fetchpriority="high"' : 'loading="lazy"')}
+        ${p.agotado ? '<span class="sello"><b>AGOTADO</b></span>' : p.etiqueta ? `<span class="etiqueta">${escapar(p.etiqueta)}</span>` : ""}
+      </button>
+      ${p.precio > 0 ? pegarPrecio(p.precio) : ""}
+      <h3>${escapar(p.nombre)}${p.variante ? `<small>${escapar(p.variante)}</small>` : ""}</h3>
+      <div class="accion">${p.agotado ? '<button class="btn-agregar" disabled>Agotado</button>' : `<button class="btn-agregar" data-accion="agregar" aria-label="Agregar ${escapar(p.completo)}">Agregar</button>${contador(p)}`}</div>
+    </article>`).join("");
+
+  $("#lineas").innerHTML = productos.map(p => `
+    <li class="linea-carrito" data-id="${escapar(p.id)}" hidden>
+      <span class="foto">${imagen(p, 'loading="lazy"')}</span>
+      <h3>${escapar(p.nombre)}<small>${p.variante ? escapar(p.variante) + " · " : ""}${pesos(p.precio)} c/u</small></h3>
+      <button type="button" class="quitar" data-accion="quitar" aria-label="Quitar ${escapar(p.completo)}"><svg class="ico" aria-hidden="true"><use href="#i-basura"/></svg></button>
+      <div class="abajo">${contador(p)}<b></b></div>
+    </li>`).join("");
+
+  $$(".foto img").forEach(esperarFoto);
+}
+
+// Esqueleto brillante mientras carga; si el archivo no existe, un emoji en vez de una imagen rota
+function esperarFoto(img) {
+  const marco = img.closest(".foto"), lista = () => marco.classList.add("lista");
+  img.onload = () => { marco.classList.remove("rota"); lista(); };
+  img.onerror = () => { if (img.hasAttribute("src")) marco.classList.add("lista", "rota"); };
+  if (img.complete && img.naturalWidth) lista();
+}
+
+const tarjetas = new Map(), renglones = new Map();
+
+function pintar() {
+  const { lineas, piezas, subtotal } = cuenta(), hay = piezas > 0;
+  for (const p of productos) {
+    const n = carrito.get(p.id) || 0, t = tarjetas.get(p.id), r = renglones.get(p.id);
+    if (!p.agotado) {
+      $(".btn-agregar", t).hidden = n > 0;
+      $(".contador", t).hidden = !n;
+      if (n) poneTexto($("output", t), n);
+    }
+    r.hidden = !n;
+    if (n) { poneTexto($("output", r), n); poneTexto($(".abajo b", r), pesos(p.precio * n)); }
+  }
+  $("#vacio").hidden = hay;
+  $("#lineas").hidden = $("#pie-carrito").hidden = !hay;
+  $("#subtotal").textContent = pesos(subtotal);
+  if (!vuelos) pintarGlobo();
+  $("#barra").classList.toggle("visible", hay);
+  if (hay) $("#barra-texto").textContent = `🛒 ${articulos(piezas)} · ${pesos(subtotal)}`;
+  pintarMechas();
+  pintarFormulario();
+}
+
+function pintarGlobo() {
+  const { piezas } = cuenta(), g = $("#globo");
+  g.hidden = !piezas;
+  g.textContent = piezas;
+  $("#btn-carrito").setAttribute("aria-label", piezas ? `Ver carrito, ${articulos(piezas)}` : "Ver carrito");
+}
+
+function pintarFormulario() {
+  for (const el of $$("[data-si]", datos)) { const [campo, valor] = el.dataset.si.split("="); el.hidden = datos.elements[campo].value !== valor; }
+  const { subtotal } = cuenta(), entrega = datos.elements.entrega.value, { envio, total } = calcular(subtotal, entrega);
+  $("#nota-pago").textContent = `💵 Pago solo en efectivo, ${entrega === "recoger" ? "al recoger" : "al recibir"}`;
+  $("#mini").hidden = !envio;
+  $("#r-subtotal").textContent = pesos(subtotal);
+  $("#r-envio").textContent = envio ? pesos(envio) : entrega === "recoger" ? "$0 al recoger" : "GRATIS";
+  poneTexto($("#r-total"), pesos(total));
+  const { monto } = leerDatos();
+  poneTexto($("#pista-pago"), monto && monto < total ? `Ojo: tu total es ${pesos(total)}, con ${pesos(monto)} no alcanza.` : "");
+  for (const b of $$("#atajos button")) b.setAttribute("aria-pressed", b.dataset.fecha === datos.elements.fecha.value);
+}
+
+/* ---------- La mecha de envío gratis ---------- */
+const CUERDA = "M8 42C26 24 44 22 64 36S100 56 122 41S158 22 180 36S218 56 240 42S280 36 291 49";
+const mechas = [$("#mecha"), $("#mini-mecha")].map(el => {
+  el.innerHTML = `<svg viewBox="0 0 320 62" aria-hidden="true"><path class="cuerda" d="${CUERDA}"/><path class="trenza" d="${CUERDA}"/><path class="quemada" d="${CUERDA}" pathLength="100"/>
+    <svg class="nave" x="275" y="0" width="32" height="53"><use href="#nave"/></svg>
+    <g class="premio" transform="translate(291 27)"><polygon points="${puntas(11, 29, 27, .78, .08)}"/><text y="7">$0</text></g>
+    <g class="flama"><g><circle r="13"/><path d="M0-9 1.9-1.9 9 0 1.9 1.9 0 9-1.9 1.9-9 0-1.9-1.9z"/></g></g></svg><p></p>`;
+  return { el, k: 0, turno: 0, quemada: $(".quemada", el), flama: $(".flama", el), texto: $("p", el) };
+});
+const largoCuerda = mechas[0].quemada.getTotalLength();
+
+function quemar(m, k) {
+  const p = mechas[0].quemada.getPointAtLength(largoCuerda * k);
+  m.k = k;
+  m.quemada.style.strokeDasharray = `${k * 100} 200`;
+  m.flama.setAttribute("transform", `translate(${p.x} ${p.y})`);
+}
+
+function liberar(m) {
+  m.el.classList.add("libre");
+  m.texto.innerHTML = "<b>¡Envío GRATIS desbloqueado!</b>";
+}
+
+function pintarMechas(alInicio) {
+  const { subtotal } = cuenta(), falta = aCentavos(CONFIG.MINIMO_ENVIO_GRATIS - subtotal);
+  const meta = falta > 0 ? subtotal / CONFIG.MINIMO_ENVIO_GRATIS : 1;
+  for (const m of mechas) {
+    if (falta > 0) { m.el.classList.remove("libre"); m.texto.innerHTML = `Te faltan <b>${pesos(falta)}</b> para envío GRATIS 🚀`; }
+    else if (m.k === 1) liberar(m);                                             // bajó del mínimo y volvió a subir con el carrito cerrado
+    if (alInicio) { quemar(m, meta); if (meta === 1) liberar(m); continue; }
+    if (!pila.includes("carrito") || m.k === meta) continue;                    // con el carrito cerrado espera: se quema cuando lo puedan ver
+    const desde = m.k, yo = ++m.turno;
+    animar(calmo.matches ? 1 : 250 + 650 * Math.abs(meta - desde), k => { if (yo === m.turno) quemar(m, desde + (meta - desde) * k); })
+      .then(() => { if (yo === m.turno && meta === 1 && !m.el.classList.contains("libre")) m === mechas[0] ? despegar(m) : liberar(m); });
+  }
+}
+
+function despegar(m) {
+  const { x, y, r } = centro($(".nave", m.el));
+  liberar(m);
+  if (calmo.matches || pila[pila.length - 1] !== "carrito") return sonido.acorde();
+  const nave = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  nave.setAttribute("class", "nave-suelta");
+  nave.setAttribute("width", r.width); nave.setAttribute("height", r.height);
+  nave.innerHTML = '<use href="#nave"/>';
+  document.body.append(nave);
+  fuegos.humo(x, y + r.height / 2, 40);
+  sonido.lanzamiento(paneo(x), .75);
+  fuegos.lanzar({
+    x0: x, y0: y + r.height / 2, x: x - innerWidth * (enPanel.matches ? .08 : .3), y: innerHeight * .24, ms: 750,
+    alMover: (nx, ny) => { nave.style.transform = `translate(${nx - r.width / 2}px,${ny - r.height}px) rotate(-14deg)`; },
+    alLlegar(nx, ny) {
+      nave.remove();
+      fuegos.estallar(nx, ny, { tipo: "crisantemo", color: fuegos.DORADO });
+      fuegos.estallar(nx, ny, { tipo: "anillo", color: fuegos.CIAN, escala: .8 });
+      sonido.boom(paneo(nx), .5); sonido.acorde();
+    },
+  });
+}
+
+// Chispitas en la punta encendida mientras el carrito está a la vista
+setInterval(() => {
+  const m = mechas[0];
+  if (document.hidden || calmo.matches || pila[pila.length - 1] !== "carrito" || !carrito.size || m.el.classList.contains("libre")) return;
+  const { x, y } = centro(m.flama);
+  fuegos.chispas(x, y, 1, { v: 90, dura: .5, tam: 2, arriba: 50 });
+}, 80);
+
+/* ---------- Cuenta regresiva ---------- */
+function pintarFecha() {
+  const hoy = new Date(), c = $("#cuenta"), mes = hoy.getMonth();
+  if (datos.elements.fecha.min !== fechaLocal(hoy)) prepararFechas();           // pasó la medianoche: "Hoy" y "Mañana" ya son otros días
+  if (mes === 11) {
+    const anio = hoy.getFullYear() + 1, s = Math.max(0, Math.ceil((new Date(anio, 0, 1) - hoy) / 1000));
+    const partes = [["días", s / 86400], ["horas", s / 3600 % 24], ["min", s / 60 % 60], ["seg", s % 60]].map(([t, n]) => [t, dos(Math.floor(n))]);
+    if (c.dataset.anio !== String(anio)) {
+      c.dataset.anio = anio;
+      c.innerHTML = `<h3>Faltan para el ${anio}</h3><div class="digitos" role="timer">${partes.map(([t]) => `<div><b><i></i><i></i></b><span>${t}</span></div>`).join("")}</div>`;
+    }
+    $$("b i", c).forEach((d, i) => poneTexto(d, partes[i >> 1][1][i % 2]));
+  } else if (mes === 0 && hoy.getDate() <= 6) {
+    if (c.dataset.anio !== "feliz") { c.dataset.anio = "feliz"; c.innerHTML = `<p class="feliz">¡Feliz ${hoy.getFullYear()}!</p>`; }
+  }
+  c.hidden = !(mes === 11 || (mes === 0 && hoy.getDate() <= 6));
+  setTimeout(pintarFecha, 1000 - Date.now() % 1000 + 4);
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   8. CAPAS: hojas, botón "atrás", foco y bloqueo del fondo
+   ═══════════════════════════════════════════════════════════════ */
+const capas = {
+  ficha: { el: $("#ficha") },
+  visor: { el: $("#visor") },
+  carrito: { el: $("#carrito"), abre: () => { verPaso(1); pintarMechas(); } },
+  datos: { el: $("#carrito"), abre: () => verPaso(2), cierra: () => verPaso(1) },
+  final: { el: $("#final"), cierra: () => apagarFinal() },
+};
+const bloques = ["#cabecera", "#app", "#barra", "#ficha", "#carrito", "#visor", "#final", "#pregunta"].map(s => $(s));
+const pila = [], focos = [];                                                    // capas abiertas, de abajo hacia arriba
+let volviendo = null, preguntando = false;
+
+const capaActual = () => preguntando ? $("#pregunta") : pila.length ? capas[pila[pila.length - 1]].el : null;
+
+function acomodar() {
+  const arriba = capaActual();
+  movido = performance.now();
+  document.documentElement.classList.toggle("con-capa", !!arriba);
+  $("#velo").classList.toggle("visible", pila.length > 0);
+  for (const el of bloques) el.inert = !!arriba && el !== arriba;
+  fuegos.cieloQuieto(!!arriba);
+}
+
+function abrir(id) {
+  if (volviendo || pila.includes(id)) return false;
+  focos.push(document.activeElement);
+  pila.push(id);
+  history.pushState({ prof: pila.length }, "");                                 // así "atrás" cierra la capa en vez de salir
+  capas[id].el.classList.add("abierta");
+  capas[id].abre?.();
+  acomodar();
+  capas[id].el.blur();                                                          // del paso 1 al 2 el foco ya estaba aquí: así el lector lo vuelve a anunciar
+  capas[id].el.focus({ preventScroll: true });
+  return true;
+}
+
+// Cierra las n capas de arriba usando el historial; el cierre real ocurre en popstate
+function cerrar(n = 1, luego) {
+  if (volviendo || !pila.length) return;
+  const prof = Math.max(0, pila.length - n);
+  volviendo = { luego };
+  history.go(prof - pila.length);
+  const mio = volviendo;
+  setTimeout(() => { if (volviendo === mio) bajarA(prof); }, 400);              // por si el navegador no avisa
+}
+const cerrarHoja = (el, luego) => cerrar(pila.filter(id => capas[id].el === el).length, luego);
+
+function bajarA(prof) {
+  let foco;
+  while (pila.length > prof) {
+    const capa = capas[pila.pop()];
+    foco = focos.pop();
+    capa.cierra?.();
+    if (!pila.some(id => capas[id].el === capa.el)) { capa.el.classList.remove("abierta", "tirando"); capa.el.style.transform = ""; }
+  }
+  $("#velo").style.opacity = "";
+  const luego = volviendo?.luego;
+  volviendo = null;
+  acomodar();
+  foco?.focus?.({ preventScroll: true });
+  luego?.();
+}
+
+// Deslizar hacia abajo: desde la manija, o desde el contenido cuando está hasta arriba
+function hacerDeslizable(hoja) {
+  let y0 = 0, x0 = 0, dy = 0, t0 = 0, estado = "no";                            // no → quizá → sí
+  const inicia = (x, y, en) => {
+    let c = en;
+    while (c !== hoja && !c.scrollTop) c = c.parentElement;                     // ¿algo entre el dedo y la hoja está desplazado?
+    estado = enPanel.matches || c !== hoja || window.visualViewport?.scale > 1.01 || en.closest("input:not([type=radio]),textarea") ? "no" : "quiza";
+    x0 = x; y0 = y; dy = 0; t0 = performance.now();
+  };
+  const mueve = (x, y, e) => {
+    if (estado === "no" || !hoja.classList.contains("abierta")) return;
+    dy = y - y0;
+    if (estado === "quiza") {
+      if (dy < 0 || Math.abs(x - x0) > Math.abs(dy)) { if (Math.hypot(x - x0, dy) > 6) estado = "no"; return; }
+      if (dy < 6) return;                                                       // un toque tembloroso no es un jalón
+      estado = "si"; hoja.classList.add("tirando");
+    }
+    if (e.cancelable) e.preventDefault();
+    hoja.style.transform = `translateY(${Math.max(0, dy)}px)`;
+    $("#velo").style.opacity = limitar(1 - dy / hoja.offsetHeight, 0, 1);
+  };
+  const termina = () => {
+    estado = "no";                                                              // también tras un toque o con un segundo dedo: si no, la hoja seguiría al puntero
+    if (!hoja.classList.contains("tirando")) return;
+    hoja.classList.remove("tirando");
+    if (dy > 130 || (dy > 45 && dy / (performance.now() - t0) > .55)) return cerrarHoja(hoja);
+    hoja.style.transform = ""; $("#velo").style.opacity = "";
+  };
+  const manija = $(".manija", hoja);
+  manija.addEventListener("pointerdown", e => { manija.setPointerCapture(e.pointerId); inicia(e.clientX, e.clientY, manija); });
+  manija.addEventListener("pointermove", e => mueve(e.clientX, e.clientY, e));
+  manija.addEventListener("pointerup", termina);
+  manija.addEventListener("pointercancel", termina);
+  hoja.addEventListener("touchstart", e => { if (e.target !== manija) e.touches.length === 1 ? inicia(e.touches[0].clientX, e.touches[0].clientY, e.target) : termina(); }, { passive: true });
+  hoja.addEventListener("touchmove", e => { if (e.target !== manija) mueve(e.touches[0].clientX, e.touches[0].clientY, e); }, { passive: false });
+  hoja.addEventListener("touchend", e => { if (e.target !== manija) termina(); });
+  hoja.addEventListener("touchcancel", e => { if (e.target !== manija) termina(); });
+}
+
+function verPaso(n) {
+  $("#carrito").dataset.paso = n;
+  $("#titulo-carrito").textContent = n === 1 ? "Tu carrito" : "Tus datos";
+  $("#titulo-carrito").hidden = n === 2;
+  $("#carrito").setAttribute("aria-label", n === 1 ? "Carrito" : "Tus datos");
+  $("#atras").hidden = n === 1;
+  $$(".indicador li").forEach((li, i) => { li.classList.toggle("hecho", i < n); i + 1 === n ? li.setAttribute("aria-current", "step") : li.removeAttribute("aria-current"); });
+  if (n === 2) { prepararFechas(); pintarFormulario(); datos.scrollTop = 0; }
+}
+
+/* ---------- Ficha y visor ---------- */
+let enFicha = null, cantidadFicha = 1;
+function abrirFicha(p) {
+  enFicha = p;
+  const img = $("#ficha-foto");
+  if (img.getAttribute("src") !== p.foto) { img.closest(".foto").classList.remove("lista", "rota"); img.src = p.foto; }
+  img.alt = p.completo;
+  esperarFoto(img);
+  $("#ficha-precio").innerHTML = p.precio > 0 ? pegarPrecio(p.precio) : "";
+  $("#ficha-nombre").textContent = p.nombre;
+  $("#ficha-desc").textContent = p.descripcion || "";
+  $("#ficha-cantidad").hidden = p.agotado;
+  $("#ficha-agregar").disabled = p.agotado;
+  $("#ficha-agregar").textContent = p.agotado ? "Agotado" : "Agregar al carrito";
+  ponerCantidadFicha(1);
+  $("#ficha .cuerpo").scrollTop = 0;
+  abrir("ficha");
+}
+function ponerCantidadFicha(n) {
+  cantidadFicha = limitar(n, 1, MAXIMO);
+  $("#ficha-n").textContent = cantidadFicha;
+  $('[data-accion="ficha-menos"]').disabled = cantidadFicha === 1;
+  $('[data-accion="ficha-mas"]').disabled = cantidadFicha === MAXIMO;
+}
+
+const visor = (() => {
+  const caja = $("#visor"), img = $("#visor-foto"), dedos = new Map();
+  let s = 1, x = 0, y = 0, previo = null, toque = null, ultimo = null;
+  const poner = (suave) => {
+    const mx = Math.max(0, (img.offsetWidth * s - caja.clientWidth) / 2), my = Math.max(0, (img.offsetHeight * s - caja.clientHeight) / 2);
+    x = limitar(x, -mx, mx); y = limitar(y, -my, my);
+    img.style.transition = suave && !calmo.matches ? "transform .28s ease-out" : "none";
+    img.style.transform = `translate(${x}px,${y}px) scale(${s})`;
+  };
+  // Punto medio de los dedos (desde el centro de la pantalla) y su separación
+  const medir = () => {
+    const [a, b = a] = [...dedos.values()];
+    return a && { x: (a.x + b.x) / 2 - caja.clientWidth / 2, y: (a.y + b.y) / 2 - caja.clientHeight / 2, d: Math.hypot(a.x - b.x, a.y - b.y) };
+  };
+  caja.addEventListener("pointerdown", e => {
+    if (e.target.closest("button")) return;
+    caja.setPointerCapture(e.pointerId);
+    dedos.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    previo = medir();
+    toque = dedos.size === 1 ? { x: e.clientX, y: e.clientY, t: e.timeStamp } : null;
+  });
+  caja.addEventListener("pointermove", e => {
+    if (!dedos.has(e.pointerId)) return;
+    dedos.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (toque && Math.hypot(e.clientX - toque.x, e.clientY - toque.y) > 10) toque = null;
+    const m = medir(), n = limitar(previo.d ? s * m.d / previo.d : s, 1, 5), r = n / s;
+    x = m.x - (previo.x - x) * r; y = m.y - (previo.y - y) * r; s = n;
+    previo = m;
+    poner();
+  });
+  const suelta = e => {
+    if (!dedos.delete(e.pointerId)) return;
+    previo = medir();
+    if (!toque || e.type === "pointercancel" || e.timeStamp - toque.t > 300) return;
+    if (ultimo && toque.t - ultimo.t < 350 && Math.hypot(toque.x - ultimo.x, toque.y - ultimo.y) < 40) {      // doble toque
+      if (s > 1) { s = 1; x = y = 0; }
+      else { s = 2.6; x = -(toque.x - caja.clientWidth / 2) * (s - 1); y = -(toque.y - caja.clientHeight / 2) * (s - 1); }
+      ultimo = null;
+      poner(true);
+    } else ultimo = toque;
+  };
+  caja.addEventListener("pointerup", suelta);
+  caja.addEventListener("pointercancel", suelta);
+  return p => { img.src = p.foto; img.alt = p.completo; dedos.clear(); s = 1; x = y = 0; if (abrir("visor")) poner(); };
+})();
+
+/* ═══════════════════════════════════════════════════════════════
+   9. AGREGAR AL CARRITO: la foto vuela dejando chispas
+   ═══════════════════════════════════════════════════════════════ */
+let vuelos = 0;
+function volar(img, alLlegar) {
+  if (calmo.matches || vuelos >= 4) return alLlegar();
+  const a = centro(img), b = centro($("#btn-carrito")), w = Math.min(a.r.width, 170), h = w * 4 / 3;
+  const m = { x: (a.x + b.x) / 2 + (a.x < b.x ? -90 : 90), y: Math.min(a.y, b.y) - 70 };   // punto de control de la curva Bézier
+  const copia = document.createElement("img");
+  copia.src = img.currentSrc || img.src; copia.alt = "";
+  copia.style.cssText = `position:fixed;left:0;top:0;width:${w}px;height:${h}px;object-fit:cover;border-radius:14px;z-index:88;pointer-events:none;box-shadow:0 0 26px var(--dorado)`;
+  document.body.append(copia);
+  vuelos++;
+  animar(680, t => {
+    const k = t * t * (3 - 2 * t), u = 1 - k;
+    const x = u * u * a.x + 2 * u * k * m.x + k * k * b.x, y = u * u * a.y + 2 * u * k * m.y + k * k * b.y;
+    copia.style.transform = `translate(${x - w / 2}px,${y - h / 2}px) scale(${1 - .86 * k}) rotate(${-25 * k}deg)`;
+    fuegos.chispas(x, y, 2, { v: 70, dura: .6, g: 160, tam: 2.6, ancho: w * .5 * u, alto: h * .5 * u });
+  }).then(() => { copia.remove(); vuelos--; alLlegar(); });
+}
+
+function agregar(id, n, img) {
+  const antes = carrito.get(id) || 0;
+  if (antes + n > MAXIMO) { avisar(`Máximo ${MAXIMO} por producto`); if (antes === MAXIMO) return; }
+  volar(img, () => {
+    const boton = $("#btn-carrito"), { x, y } = centro(boton);
+    pintarGlobo();
+    if (!calmo.matches) {
+      boton.animate({ transform: ["none", "scale(1.4) rotate(-14deg)", "scale(.88) rotate(9deg)", "scale(1.12)", "none"] }, 460);
+      $("#globo").animate({ transform: ["scale(.3)", "scale(1.6)", "none"] }, { duration: 380, easing: "ease-out" });
+    }
+    fuegos.chispas(x, y, 26, { v: 260, dura: .6 });
+    pegatina("¡POW!", x - 30, y + 62, { ancho: 128, ms: 600 });
+    sonido.pop(paneo(x));
+    vibrar(12);
+  });
+  poner(id, antes + n);
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   10. FORMULARIO
+   ═══════════════════════════════════════════════════════════════ */
+let ubicacion = null;
+
+function leerDatos() {
+  const d = Object.fromEntries([...new FormData(datos)].map(([k, v]) => [k, v.trim()]));
+  d.monto = /^\$?\s*\d{1,3}(,?\d{3})*(\.\d{1,2})?$/.test(d.paga) ? Number(d.paga.replace(/[$,\s]/g, "")) : 0;   // "1,000" y "$1000" valen 1000
+  return d;
+}
+function guardarDatos() {
+  const { nombre, entrega, direccion, referencias } = leerDatos();
+  memoria.guardar("datos", { nombre, entrega, direccion, referencias });
+}
+function recordarDatos() {
+  const d = memoria.leer("datos", {});
+  for (const campo of ["nombre", "entrega", "direccion", "referencias"]) if (typeof d[campo] === "string") datos.elements[campo].value = d[campo];
+}
+
+function prepararFechas() {
+  const hoy = new Date(), a = hoy.getFullYear(), m = hoy.getMonth(), d = hoy.getDate();
+  const atajos = [["Hoy", hoy], ["Mañana", new Date(a, m, d + 1)]];
+  if (m === 11) for (const dia of [24, 31]) if (d <= dia) atajos.push([`${dia} dic`, new Date(a, 11, dia)]);
+  $("#atajos").innerHTML = atajos.map(([t, f]) => `<button type="button" data-accion="atajo" data-fecha="${fechaLocal(f)}" aria-pressed="${fechaLocal(f) === datos.elements.fecha.value}">${t}</button>`).join("");
+  datos.elements.fecha.min = fechaLocal(hoy);
+  datos.elements.fecha.max = fechaLocal(new Date(a + 1, m, d));                 // el mensaje no lleva año: más lejos se confundiría
+}
+
+function olvidarUbicacion() {
+  ubicacion = null;
+  $("#estado-ubi").textContent = "";
+  $("#btn-ubicacion").hidden = false;
+}
+
+function ubicar(boton) {
+  const estado = $("#estado-ubi");
+  const falla = () => { boton.disabled = false; estado.textContent = "No pudimos ver tu ubicación. No pasa nada: con tu dirección llegamos."; };
+  if (!navigator.geolocation) return falla();
+  boton.disabled = true;
+  estado.textContent = "Buscando tu ubicación…";
+  navigator.geolocation.getCurrentPosition(({ coords: c }) => {
+    ubicacion = `${c.latitude.toFixed(6)},${c.longitude.toFixed(6)}`;
+    boton.disabled = false; boton.hidden = true;
+    estado.innerHTML = `Ubicación agregada ✓ (±${Math.round(c.accuracy)} m) <button type="button" data-accion="quitar-ubicacion">Quitar</button>`;
+  }, falla, { enableHighAccuracy: true, timeout: 10000, maximumAge: 0 });
+}
+
+function validar() {                                                            // en el mismo orden que la pantalla
+  const d = leerDatos(), f = datos.elements.fecha, errores = [];
+  prepararFechas();
+  if ((d.nombre.match(/\p{L}/gu) || []).length < 2) errores.push(["nombre", "Escribe tu nombre, con 2 letras o más."]);
+  if (d.cuando === "fecha" && !d.fecha) errores.push(["fecha", "Elige qué día lo quieres."]);
+  else if (d.cuando === "fecha" && (d.fecha < f.min || d.fecha > f.max)) errores.push(["fecha", "Elige un día desde hoy y dentro de un año."]);
+  if (d.entrega === "domicilio" && d.direccion.length < 6) errores.push(["direccion", "Escribe calle, número y colonia para poder llegar."]);
+  return errores;
+}
+
+function marcar(campo, mensaje) {
+  const caja = $(`[data-campo="${campo}"]`);
+  caja.classList.toggle("mal", !!mensaje);
+  $(".error", caja).textContent = mensaje;
+  $("input", caja).setAttribute("aria-invalid", !!mensaje);
+}
+
+// Faltan datos: el cohete no truena, solo tiembla y echa humito
+function coheteChafa(errores) {
+  const boton = $("#kboom"), { x, y, r } = centro(boton);
+  temblar(boton, 9, 450);
+  fuegos.humo(x, r.top + 14, r.width * .7);
+  pegatina("¡FSSS!", x, y - 66, { ancho: 170, ms: 1000, giro: 7, fondo: "#CFC6DE", letra: "#FFF6E5" });
+  sonido.fsss(paneo(x));
+  vibrar(40);
+  ["nombre", "fecha", "direccion"].forEach(c => marcar(c, ""));
+  errores.forEach(([campo, mensaje]) => marcar(campo, mensaje));
+  setTimeout(() => {
+    if (pila[pila.length - 1] !== "datos") return;                              // ya se regresó: no hay a dónde desplazarse
+    const caja = $(`[data-campo="${errores[0][0]}"]`);
+    caja.scrollIntoView({ behavior: calmo.matches ? "auto" : "smooth", block: "center" });
+    $("input", caja).focus({ preventScroll: true });
+    errores.forEach(([campo]) => temblar($(`[data-campo="${campo}"]`), 7, 500));
+  }, 550);
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   11. EL PEDIDO Y LA EXPLOSIÓN
+   ═══════════════════════════════════════════════════════════════ */
+function armarPedido() {
+  const d = leerDatos(), { lineas, subtotal } = cuenta(), { envio, total } = calcular(subtotal, d.entrega);
+  const ahora = new Date(), h = ahora.getHours(), aCasa = d.entrega === "domicilio";
+  const saludo = h >= 5 && h < 12 ? "¡Buenos días!" : h >= 12 && h < 19 ? "¡Buenas tardes!" : "¡Buenas noches!";
+  const folio = `KB-${dos(ahora.getMonth() + 1)}${dos(ahora.getDate())}-${Array.from({ length: 3 }, () => unoDe("ABCDEFGHJKLMNPQRSTUVWXYZ23456789")).join("")}`;
+  const e = emoji => CONFIG.EMOJIS_EN_MENSAJE ? emoji + " " : "";
+  const mensaje = [
+    `${saludo} Quiero encargarle lo siguiente:`,
+    "",
+    `${e("🧾")}*Pedido ${folio}*`,
+    ...lineas.map(l => `• ${l.n} × ${l.p.completo} — ${pesos(l.total)}`),
+    "",
+    `Subtotal: ${pesos(subtotal)}`,
+    `Envío: ${envio ? `${pesos(envio)} (compra menor a ${pesos(CONFIG.MINIMO_ENVIO_GRATIS)})` : aCasa ? "GRATIS" : "$0 (paso a recoger)"}`,
+    `*TOTAL: ${pesos(total)}*`,
+    "",
+    `${e("👤")}*Nombre:* ${d.nombre}`,
+    aCasa ? `${e("🛵")}*Entrega:* A domicilio` : `${e("🏪")}*Entrega:* Paso a recoger`,
+    `${e("📅")}*Cuándo:* ${d.cuando === "fecha" ? `${fechaLarga(d.fecha)} · ${d.horario}` : "Lo antes posible"}`,
+    aCasa && `${e("📍")}*Dirección:* ${d.direccion}`,
+    aCasa && !!d.referencias && `${e("🏠")}*Referencias:* ${d.referencias}`,
+    aCasa && !!ubicacion && `${e("📌")}*Ubicación:* https://www.google.com/maps/search/?api=1&query=${ubicacion}`,
+    `${e("💵")}*Pago:* ${CONFIG.PAGO}${d.paga ? ` · paga con ${d.monto ? pesos(d.monto) : d.paga}` : ""}`,      // "2 de 200" viaja como lo escribió
+    !!d.notas && `${e("📝")}*Notas:* ${d.notas}`,
+    "",
+    `¡Gracias!${CONFIG.EMOJIS_EN_MENSAJE ? " 🎉" : ""}`,
+  ].filter(r => r !== false).join("\n");
+  return { folio, mensaje, url: "https://api.whatsapp.com/send?phone=" + String(CONFIG.WHATSAPP).replace(/\D/g, "") + "&text=" + encodeURIComponent(mensaje) };
+}
+
+// Corta el botón en 16 triángulos irregulares que encajan entre sí y los lanza con gravedad
+function partir(boton) {
+  const { r } = centro(boton), LADOS = 7, caja = $("#fragmentos");
+  const orilla = y => Array.from({ length: LADOS + 1 }, (_, i) => [i % LADOS ? (i + azar(-.36, .36)) * 100 / LADOS : i / LADOS * 100, y]);
+  const a = orilla(0), b = orilla(100), piezas = [];
+  for (let i = 0; i < LADOS; i++) piezas.push(...(Math.random() < .5
+    ? [[a[i], a[i + 1], b[i]], [a[i + 1], b[i + 1], b[i]]]
+    : [[a[i], a[i + 1], b[i + 1]], [a[i], b[i + 1], b[i]]]));
+  for (let i = 0; i < 2; i++) {                                                 // dos piezas se parten otra vez: 14 + 2 = 16
+    const [p, q, s] = piezas.splice(Math.floor(azar(0, piezas.length)), 1)[0], t = azar(.35, .65);
+    const m = [q[0] + (s[0] - q[0]) * t, q[1] + (s[1] - q[1]) * t];
+    piezas.push([p, q, m], [p, m, s]);
+  }
+  for (const t of piezas) {
+    const gx = (t[0][0] + t[1][0] + t[2][0]) / 3, gy = (t[0][1] + t[1][1] + t[2][1]) / 3;
+    const f = boton.cloneNode(true);
+    f.removeAttribute("id"); f.removeAttribute("data-accion"); f.tabIndex = -1;
+    f.classList.add("fragmento");
+    Object.assign(f.style, { left: `${r.left}px`, top: `${r.top}px`, width: `${r.width}px`, height: `${r.height}px`, clipPath: `polygon(${t.map(([x, y]) => `${x}% ${y}%`)})`, transformOrigin: `${gx}% ${gy}%` });
+    const vx = (gx - 50) * azar(5, 10) + azar(-80, 80), vy = -azar(280, 820), giro = azar(-620, 620), eje = `${azar(-1, 1)},${azar(-1, 1)},${azar(.4, 1)}`;
+    f.animate(Array.from({ length: 13 }, (_, i) => {
+      const s = i / 12 * .9;
+      return { transform: `translate(${vx * s}px,${vy * s + 950 * s * s}px) perspective(700px) rotate3d(${eje},${giro * s}deg)`, opacity: i < 9 ? 1 : (12 - i) / 4 };
+    }), { duration: 900, fill: "forwards" }).onfinish = () => f.remove();
+    caja.append(f);
+  }
+}
+
+let pedido = null, relojes = null;                                              // relojes: temporizadores del espectáculo en curso
+
+function encender() {
+  if (relojes) return;
+  if (!carrito.size) { sonido.fsss(); avisar("Tu carrito está vacío"); return cerrar(); }
+  const errores = validar();
+  if (errores.length) return coheteChafa(errores);
+
+  guardarDatos();
+  $("#texto-final").textContent = "Abriendo WhatsApp…";
+  if (!abrir("final")) return;                                                  // bloquea los toques; "atrás" cancela todo
+
+  relojes = [];
+  const en = (ms, f) => relojes.push(setTimeout(f, ms));
+  const boton = $("#kboom"), final = $("#final"), suave = calmo.matches;
+
+  if (suave) {
+    const { x, y } = centro(boton);
+    boton.animate({ opacity: [1, 0] }, { duration: 500, fill: "forwards" });
+    fuegos.chispas(x, y, 120, { v: 220, dura: .9 });
+    sonido.boom(0, .5);
+  } else {
+    // 0 ms: la mecha le da la vuelta al borde
+    boton.classList.add("prendido");
+    sonido.crackle(0, .65, .8);
+    const borde = $("rect", boton), largo = borde.getTotalLength();
+    animar(600, k => {
+      if (!relojes) return;
+      const p = borde.getPointAtLength(largo * k), r = borde.parentNode.getBoundingClientRect();
+      fuegos.chispas(r.left + p.x, r.top + p.y, 4, { v: 170, dura: .55, tam: 3 });
+    });
+    en(600, () => temblar(boton, 6, 120));
+    en(720, () => {                                                             // ¡KBOOM!
+      const { x, y, r } = centro(boton);
+      partir(boton);
+      boton.style.visibility = "hidden";
+      const destello = document.createElement("div");
+      destello.className = "destello";
+      document.body.append(destello);
+      destello.animate({ opacity: [.85, 0] }, { duration: 250, fill: "forwards" }).onfinish = () => destello.remove();
+      ["#app", "#cabecera", "#carrito"].forEach(s => temblar($(s), 13, 400));
+      fuegos.onda(x, y);
+      fuegos.chispas(x, y, 175, { v: 720, dura: .98, g: 560, tam: 3.5, ancho: r.width, alto: r.height, arriba: 120, colores: [fuegos.DORADO, fuegos.DORADO, fuegos.ROSA, fuegos.CREMA, fuegos.CIAN] });
+      sonido.boom(paneo(x), 1); sonido.crackle(paneo(x), 1.3, .5);
+      vibrar([30, 40, 90]);
+    });
+    // 700–2600 ms: gran final; el segundo cohete escribe ¡GRACIAS!
+    ["peonia", "gracias", "sauce", "anillo", "crisantemo", "crossette", "peonia", "sauce"].forEach((tipo, i) => en(700 + i * 165, () => coheteFinal(tipo)));
+  }
+
+  en(700, () => {
+    final.classList.add("noche");
+    $("#letrero").innerHTML = vineta("¡KBOOM!", { tam: 96, picos: 17, borde: 7 });
+    $("#velocidad").innerHTML = Array.from({ length: 38 }, () => {
+      const a = azar(0, 2 * Math.PI), d = azar(.006, .03), r = azar(17, 30), q = (g, l) => `${(Math.cos(g) * l).toFixed(2)},${(Math.sin(g) * l).toFixed(2)}`;
+      return `<polygon points="${q(a, r)} ${q(a - d, 90)} ${q(a + d, 90)}"/>`;
+    }).join("");
+    $("#letrero").style.transform = "rotate(-6deg)";
+    if (suave) $("#letrero").animate({ opacity: [0, 1] }, 500);
+    else {
+      $("#letrero").animate([{ transform: "scale(0) rotate(-30deg)" }, { transform: "scale(1.15) rotate(-6deg)", offset: .55, easing: "ease-in-out" }, { transform: "scale(.96) rotate(-6deg)", offset: .78 }, { transform: "scale(1) rotate(-6deg)" }], { duration: 480, easing: "ease-out" });
+      $("#velocidad").animate({ transform: ["scale(.3)", "scale(1.25)", "none"] }, { duration: 520, easing: "ease-out" });
+    }
+  });
+  en(1600, () => {
+    final.classList.add("abriendo");
+    const relleno = $("#relleno");
+    animar(700, k => {
+      if (!relojes) return;
+      relleno.style.width = `${k * 100}%`;                                      // con scaleX se trababa un instante en plena explosión
+      const r = relleno.parentNode.getBoundingClientRect();
+      fuegos.chispas(r.left + r.width * k, r.top + 4, 1, { v: 120, arriba: 60 });
+    });
+  });
+  en(2300, () => {
+    pedido = armarPedido();                                                     // hasta aquí, por si la ubicación llegó durante la explosión
+    $("#abrir-wa").href = pedido.url;
+    final.classList.add("listo");
+    memoria.guardar("pedido", Date.now());
+    window.location.href = pedido.url;                                          // no window.open: se bloquearía como pop-up
+  });
+  en(3600, () => { $("#texto-final").textContent = `Pedido ${pedido.folio}. Si WhatsApp no se abrió, toca el botón.`; });
+}
+
+function coheteFinal(tipo) {
+  const gracias = tipo === "gracias", ms = azar(460, 620);
+  const x = gracias ? innerWidth / 2 : azar(.12, .88) * innerWidth, y = innerHeight * (gracias ? .12 : azar(.1, .46));
+  sonido.lanzamiento(paneo(x), ms / 1000);
+  fuegos.lanzar({
+    x0: limitar(x + azar(-90, 90), 8, innerWidth - 8), y0: innerHeight + 14, x, y, ms,
+    alLlegar() {
+      if (gracias) fuegos.escribir("¡GRACIAS!", x, y, { ancho: Math.min(innerWidth * .9, 640), color: fuegos.CIAN });
+      else fuegos.estallar(x, y, { tipo });
+      sonido.boom(paneo(x), .38);
+      if (tipo === "sauce" || tipo === "crossette") sonido.crackle(paneo(x), .9, .35);
+    },
+  });
+}
+
+function apagarFinal() {
+  relojes?.forEach(clearTimeout);
+  relojes = null;
+  fuegos.limpiar();
+  const boton = $("#kboom");
+  boton.getAnimations().forEach(a => { if (a.effect.getTiming().fill === "forwards") a.cancel(); });
+  boton.classList.remove("prendido");
+  boton.style.visibility = "";
+  $("#final").classList.remove("noche", "abriendo", "listo");
+  $("#fragmentos").replaceChildren();
+}
+
+// Al volver de WhatsApp: preguntar antes de vaciar el carrito
+const pedidoReciente = () => carrito.size > 0 && Date.now() - memoria.leer("pedido", 0) < 30 * 60e3;
+function preguntar() {
+  if (preguntando || document.hidden || !pedidoReciente()) return;
+  preguntando = true;
+  $("#pregunta").classList.add("abierta");
+  acomodar();
+  $("#pregunta").focus({ preventScroll: true });
+}
+function responder(enviado) {
+  preguntando = false;
+  $("#pregunta").classList.remove("abierta");
+  acomodar();
+  capaActual()?.focus({ preventScroll: true });
+  if (!enviado) return;
+  memoria.guardar("pedido", 0);
+  carrito.clear();
+  memoria.guardar("carrito", {});
+  datos.reset(); recordarDatos(); olvidarUbicacion();                           // fecha, pago, notas y ubicación eran de ese pedido
+  $$(".mal", datos).forEach(c => marcar(c.dataset.campo, ""));
+  pintar();
+  const gracias = () => avisar("¡Gracias! Que tu fiesta haga KBOOM 🎆");
+  if (pila.length) cerrar(pila.length, gracias); else gracias();
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   12. INTRO: un cohete dibuja KBOOM y se funde con el logo (máx. 1.8 s)
+   ═══════════════════════════════════════════════════════════════ */
+function intro() {
+  const telon = $("#intro"), logo = $("#logo");
+  if (calmo.matches || memoria.leer("intro", false, "sessionStorage") || pedidoReciente()) return telon.remove();
+  memoria.guardar("intro", true, "sessionStorage");
+  const gigante = logo.cloneNode(true);
+  gigante.removeAttribute("id"); gigante.setAttribute("aria-hidden", "true");
+  telon.append(gigante);
+  logo.style.visibility = "hidden";
+
+  let sigue = true;
+  const en = (ms, f) => setTimeout(() => sigue && f(), ms);
+  const fin = saltada => { if (!sigue) return; sigue = false; movido = performance.now(); if (saltada) fuegos.limpiar(); telon.remove(); logo.style.visibility = ""; removeEventListener("keydown", fin); };
+  telon.addEventListener("click", fin);                                         // no pointerdown: el mismo toque le caería al producto de abajo
+  addEventListener("keydown", fin);
+
+  setTimeout(fin, 1700);                                                        // pase lo que pase, la tienda aparece
+  const correr = () => {
+    if (!sigue) return;
+    const palabra = $("b", gigante), { x, y } = centro(palabra);
+    fuegos.lanzar({
+      x0: x, y0: innerHeight + 12, x, y, ms: 420,
+      alLlegar() {
+        if (!sigue) return;
+        fuegos.estallar(x, y, { tipo: "anillo", color: fuegos.CIAN });
+        fuegos.chispas(x, y, 70, { v: 460, dura: .7 });
+        fuegos.escribir(CONFIG.NOMBRE.split(" ")[0], x, y, { ancho: palabra.offsetWidth, color: fuegos.ROSA, llega: .32, suelta: .56, dura: .8 });
+      },
+    });
+    en(880, () => gigante.animate({ opacity: [0, 1] }, { duration: 160, fill: "forwards" }));
+    en(1060, () => {
+      const a = gigante.getBoundingClientRect(), b = logo.getBoundingClientRect();
+      gigante.style.transformOrigin = "0 0";
+      gigante.animate({ transform: ["none", `translate(${b.left - a.left}px,${b.top - a.top}px) scale(${b.width / a.width})`] }, { duration: 420, easing: "cubic-bezier(.6,0,.2,1)", fill: "forwards" }).onfinish = () => fin();
+      $("i", telon).animate({ opacity: [1, 0] }, { duration: 390, fill: "forwards" });
+    });
+  };
+  requestAnimationFrame(() => requestAnimationFrame(correr));
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   13. ACCIONES: cada botón dice qué hace con data-accion
+   ═══════════════════════════════════════════════════════════════ */
+const acciones = {
+  ver: p => abrirFicha(p),
+  zoom: () => visor(enFicha),
+  agregar(p, b) {
+    const t = b.closest(".tarjeta"), conFoco = document.activeElement === b;
+    agregar(p.id, 1, $("img", t));
+    if (conFoco) $('[data-accion="mas"]', t).focus({ preventScroll: true });     // el botón se volvió contador
+    $(".accion", t).scrollIntoView({ behavior: calmo.matches ? "auto" : "smooth", block: "nearest" });   // por si lo tapa la barra inferior
+  },
+  mas(p, b) {
+    const t = b.closest(".tarjeta");
+    if (t) return agregar(p.id, 1, $("img", t));
+    if (carrito.get(p.id) === MAXIMO) return avisar(`Máximo ${MAXIMO} por producto`);
+    poner(p.id, carrito.get(p.id) + 1);
+    sonido.pop(paneo(centro(b).x)); vibrar(12);
+  },
+  menos(p, b) {
+    const t = b.closest(".tarjeta"), conFoco = document.activeElement === b;
+    poner(p.id, (carrito.get(p.id) || 1) - 1);
+    if (conFoco && !carrito.has(p.id)) (t ? $(".btn-agregar", t) : $("#carrito")).focus({ preventScroll: true });
+  },
+  quitar(p) { poner(p.id, 0); $("#carrito").focus({ preventScroll: true }); },
+  "ficha-menos": () => ponerCantidadFicha(cantidadFicha - 1),
+  "ficha-mas": () => ponerCantidadFicha(cantidadFicha + 1),
+  "ficha-agregar"() { agregar(enFicha.id, cantidadFicha, $("#ficha-foto")); cerrar(); },
+  "ver-carrito": () => abrir("carrito"),
+  continuar: () => abrir("datos"),
+  atras: () => cerrar(),
+  cerrar: (_, b) => cerrarHoja(b.closest(".capa")),
+  // Un cuadro después: Chrome restaura el desplazamiento del historial al cerrar la hoja y cancelaría este
+  seguir: () => cerrarHoja($("#carrito"), () => requestAnimationFrame(() => $("#productos").scrollIntoView({ behavior: calmo.matches ? "auto" : "smooth" }))),
+  atajo(_, b) { datos.elements.fecha.value = b.dataset.fecha; marcar("fecha", ""); pintarFormulario(); },
+  ubicar: (_, b) => ubicar(b),
+  "quitar-ubicacion"() { olvidarUbicacion(); movido = performance.now(); $("#btn-ubicacion").focus({ preventScroll: true }); },
+  kboom: () => encender(),
+  async copiar(_, b) {
+    try { await copiar(pedido.mensaje); b.textContent = "¡Copiado! ✓"; } catch { b.textContent = "No se pudo copiar"; }
+    setTimeout(() => { b.textContent = "Copiar pedido"; }, 1800);
+  },
+  "a-la-tienda": () => cerrar(pila.length),
+  "si-enviado": () => responder(true),
+  "no-enviado": () => responder(false),
+  sonido() { sonido.alternar(); pintarSonido(); sonido.pop(.7); },
+  async compartir() {
+    const url = CONFIG.URL_SITIO || DIRECCION_TIENDA;
+    try {
+      if (navigator.share) await navigator.share({ title: CONFIG.NOMBRE, text: "¡Prende tu fiesta de fin de año!", url });
+      else { await copiar(url); avisar("¡Link copiado! Pégalo donde quieras."); }
+    } catch (e) { if (!/Abort|InvalidState/.test(e.name)) avisar("No se pudo compartir: " + url); }      // cerró el menú, o ya estaba abierto
+  },
+};
+
+function pintarSonido() {
+  const b = $("#btn-sonido");
+  b.setAttribute("aria-pressed", sonido.mudo);
+  $("use", b).setAttribute("href", sonido.mudo ? "#i-mudo" : "#i-sonido");
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   14. ARRANQUE DE LA TIENDA
+   ═══════════════════════════════════════════════════════════════ */
+function iniciar() {
+  history.replaceState({ prof: 0 }, "");
+  // Que el teclado de Android encoja la página y el formulario se pueda recorrer completo. Safari no conoce esta opción y la marca como error
+  if (/Android/.test(navigator.userAgent)) $('meta[name="viewport"]').content += ", interactive-widget=resizes-content";
+  dibujar();
+  $$(".tarjeta").forEach(t => tarjetas.set(t.dataset.id, t));
+  $$(".linea-carrito").forEach(l => renglones.set(l.dataset.id, l));
+  recordarDatos();
+  prepararFechas();
+  pintar();
+  pintarMechas(true);
+  pintarSonido();
+  pintarFecha();
+  fuegos.arrancar();
+  intro();
+
+  document.addEventListener("click", e => {
+    const b = e.target.closest("[data-accion]");
+    if (b && !b.disabled) acciones[b.dataset.accion](producto(b.closest("[data-id]")?.dataset.id), b);
+  });
+  ["click", "pointerup"].forEach(t => addEventListener(t, sonido.despertar, true));          // los navegadores solo dan audio tras un toque
+
+  // Doble toque: el segundo no debe caerle a lo que apareció bajo el dedo (borraría otro producto o cerraría la hoja recién abierta). Enter llega con detail 0
+  let dedo = {};
+  ["mousedown", "click"].forEach(t => addEventListener(t, e => {
+    if (volviendo || (e.detail && dedo.t <= movido && performance.now() - movido < 400 && Math.hypot(e.clientX - dedo.x, e.clientY - dedo.y) < 40)) { e.preventDefault(); e.stopPropagation(); }
+    else if (t === "click") dedo = { x: e.clientX, y: e.clientY, t: performance.now() };
+  }, true));
+
+  // Chispas donde se toca. En las fotos espera a soltar, para no chispear cada vez que alguien se desplaza
+  const chispear = e => fuegos.chispas(e.clientX, e.clientY, 11);
+  addEventListener("pointerdown", e => { if (e.target.closest("button:not(.foto):not(:disabled),.btn,.opciones label")) chispear(e); });
+  addEventListener("pointerup", e => { if (e.target.closest(".tarjeta") && !e.target.closest(".accion button")) chispear(e); });
+
+  addEventListener("popstate", e => {
+    const prof = e.state?.prof ?? 0;
+    if (preguntando) responder(false);                                          // "atrás" también contesta: Todavía no
+    if (prof > pila.length) return history.go(pila.length - prof);              // botón "adelante": no hay nada que reabrir
+    bajarA(prof);
+  });
+  $("#velo").addEventListener("click", () => { const c = capaActual(); if (c) cerrarHoja(c); });
+  $("#velo").addEventListener("touchmove", e => e.preventDefault(), { passive: false });
+  $$(".hoja").forEach(hacerDeslizable);
+
+  addEventListener("keydown", e => {
+    const capa = capaActual();
+    if (!capa) return;
+    if (e.key === "Escape") return preguntando ? responder(false) : cerrar();
+    if (e.key === "Enter" && e.target.matches("#datos input:not([type=radio])")) {            // "siguiente" del teclado: pasa al otro campo
+      e.preventDefault();
+      const campos = $$("input:not([type=radio]),textarea", datos).filter(c => c.offsetParent), otro = campos[campos.indexOf(e.target) + 1];
+      return otro ? otro.focus() : e.target.blur();
+    }
+    if (e.key !== "Tab") return;                                                // foco atrapado dentro de la capa
+    const f = $$("button,a[href],input,textarea", capa).filter(x => !x.disabled && x.getClientRects().length && getComputedStyle(x).visibility === "visible");
+    const orilla = e.shiftKey ? f[0] : f[f.length - 1];
+    if (document.activeElement === orilla || (e.shiftKey && document.activeElement === capa)) { e.preventDefault(); (e.shiftKey ? f[f.length - 1] : f[0])?.focus(); }
+  });
+
+  datos.addEventListener("submit", e => e.preventDefault());
+  datos.addEventListener("input", e => {
+    const campo = e.target.closest("[data-campo]");
+    if (campo) marcar(campo.dataset.campo, "");
+    guardarDatos();
+    pintarFormulario();
+  });
+
+  $("#abrir-wa").addEventListener("click", () => memoria.guardar("pedido", Date.now()));
+  const ponerseAlDia = () => { leerCarrito(); pintar(); };
+  addEventListener("storage", ponerseAlDia);
+  document.addEventListener("visibilitychange", () => { sonido.pausa(document.hidden); if (!document.hidden) { ponerseAlDia(); preguntar(); } });
+  addEventListener("pageshow", e => { if (e.persisted) { ponerseAlDia(); preguntar(); } });  // volver desde el caché de Safari
+  preguntar();
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   15. PÓSTER CON QR (agrega ?poster a la dirección)
+   ═══════════════════════════════════════════════════════════════ */
+function poster() {
+  const [grande, ...resto] = CONFIG.NOMBRE.split(" "), hoja = document.createElement("main");
+  const paso = (icono, titulo, texto) => `<li><svg class="ico" aria-hidden="true"><use href="#${icono}"/></svg><b>${titulo}</b>${texto}</li>`;
+  document.title = `Póster · ${CONFIG.NOMBRE}`;
+  document.documentElement.classList.add("modo-poster");
+  hoja.className = "poster";
+  hoja.innerHTML = `
+    <svg class="esquina" viewBox="0 0 850 1100" aria-hidden="true">
+      <defs><pattern id="puntos" width="17" height="17" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><circle cx="8" cy="8" r="4.4" fill="#FFC23D"/></pattern>
+      <radialGradient id="baja"><stop offset=".1" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient>
+      <mask id="m"><circle cx="0" cy="0" r="330" fill="url(#baja)"/><circle cx="850" cy="1100" r="330" fill="url(#baja)"/></mask></defs>
+      <rect width="850" height="1100" fill="url(#puntos)" mask="url(#m)"/></svg>
+    <div class="poster-in">
+      <svg class="logo-poster" viewBox="0 0 600 190" role="img" aria-label="${escapar(CONFIG.NOMBRE)}">
+        <use href="#estrella" x="-22" y="-26" width="206" height="206" fill="#FFC23D" stroke="#140A26" stroke-width="2.2" stroke-linejoin="round"/>
+        <text x="36" y="132" font-size="138" textLength="540" lengthAdjust="spacingAndGlyphs" fill="#FF2E88" stroke-width="9">${escapar(grande)}</text>
+        <text x="320" y="184" font-size="40" letter-spacing="9" text-anchor="middle" fill="#fff" stroke-width="9">${escapar(resto.join(" "))}</text></svg>
+      <h2>Escanea · Elige · <em>¡KBOOM!</em> Pide por WhatsApp</h2>
+      <div class="marco-qr" id="qr">Creando el QR…</div>
+      <ol class="pasos-poster">${paso("i-elige", "Elige", "Escanea y mira los productos")}${paso("i-carrito", "Agrega", "Arma tu carrito")}${paso("i-kboom", "¡KBOOM!", "Pide por WhatsApp")}</ol>
+      <small>Envío GRATIS desde ${pesos(CONFIG.MINIMO_ENVIO_GRATIS)} · Pago en efectivo<br>${escapar(DIRECCION_TIENDA)}</small>
+    </div>`;
+  const abajo = document.createElement("div");
+  abajo.className = "no-imprimir";
+  abajo.innerHTML = `<button class="btn" id="imprimir">Imprimir</button>${location.protocol === "https:" ? "" : "<p style='margin-top:14px'>Este QR apunta a tu computadora. Publica la tienda y abre el póster desde su dirección real antes de imprimirlo.</p>"}`;
+  document.body.replaceChildren($("#defs"), hoja, abajo);
+  $("#imprimir").onclick = () => print();
+
+  const lib = document.createElement("script"), qr = $("#qr");
+  lib.src = "https://unpkg.com/qr-code-styling@1.5.0/lib/qr-code-styling.js";
+  lib.onload = () => {
+    qr.textContent = "";
+    new QRCodeStyling({
+      width: 1600, height: 1600, margin: 176, data: DIRECCION_TIENDA, image: $('link[rel="icon"]').href,
+      qrOptions: { errorCorrectionLevel: "H" },
+      imageOptions: { hideBackgroundDots: true, imageSize: .34, margin: 10 },
+      dotsOptions: { color: "#140A26", type: "square" },                        // cuadros: de lejos se leen mejor que los puntos redondos
+      cornersSquareOptions: { color: "#140A26", type: "square" },
+      cornersDotOptions: { color: "#140A26", type: "square" },
+      backgroundOptions: { color: "#ffffff" },
+    }).append(qr);
+  };
+  lib.onerror = () => { qr.textContent = "No se pudo crear el QR. Revisa tu internet y recarga."; };
+  document.head.append(lib);
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   16. AUTOPRUEBA: calla si todo está bien; avisa en la consola si una regla de dinero se rompe
+   ═══════════════════════════════════════════════════════════════ */
+{
+  const { MINIMO_ENVIO_GRATIS: min, COSTO_ENVIO: costo } = CONFIG;
+  const igual = (a, b, que) => console.assert(a === b, `KBOOM: falla ${que}: salió ${a} y debía ser ${b}`);
+  igual(precioDesdeArchivo("img/50b.jpg"), 50, "precio desde 50b.jpg");
+  igual(precioDesdeArchivo("img2/3,99.PNG"), 3.99, "precio desde 3,99.PNG");
+  igual(pesos(1250), "$1,250", "formato de miles");
+  igual(pesos(3 * 3.99), "$11.97", "formato con centavos");
+  igual(calcular(min - 10, "domicilio").total, min - 10 + costo, "envío cobrado bajo el mínimo");
+  igual(calcular(min, "domicilio").envio, 0, "envío gratis al llegar al mínimo");
+  igual(calcular(1, "recoger").envio, 0, "sin envío al recoger");
+}
+
+if (new URLSearchParams(location.search).has("poster")) poster(); else iniciar();
+</script>
+</body>
+</html>
